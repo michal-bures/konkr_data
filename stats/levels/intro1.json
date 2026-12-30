@@ -2,18 +2,21 @@
   "metadata": {
     "levelId": "intro1",
     "levelName": "Unwelcome guest",
-    "generatedAt": "2026-12-19T02:06:33.759Z",
+    "generatedAt": "2026-12-30T06:49:48.508Z",
     "expeditionId": "x-first-steps",
     "expeditionName": "Tutorial",
     "fixedAIDifficulty": "normal"
   },
   "outcomes": {
-    "lost": 288332,
+    "lost": 291045,
     "won-hard": 171,
-    "won-normal": 170319
+    "won-normal": 172205
   },
-  "players": 458822,
-  "feedbacks": {},
+  "players": 463421,
+  "feedbacks": {
+    "1": 1,
+    "5": 4
+  },
   "turnsToVictory": {
     "normal": [
       {
@@ -30,95 +33,95 @@
       },
       {
         "turns": 4,
-        "players": 4055
+        "players": 4084
       },
       {
         "turns": 5,
-        "players": 29227
+        "players": 29389
       },
       {
         "turns": 6,
-        "players": 46667
+        "players": 47031
       },
       {
         "turns": 7,
-        "players": 42308
+        "players": 42783
       },
       {
         "turns": 8,
-        "players": 22091
+        "players": 22405
       },
       {
         "turns": 9,
-        "players": 10063
+        "players": 10247
       },
       {
         "turns": 10,
-        "players": 5381
+        "players": 5498
       },
       {
         "turns": 11,
-        "players": 3157
+        "players": 3229
       },
       {
         "turns": 12,
-        "players": 1846
+        "players": 1890
       },
       {
         "turns": 13,
-        "players": 1155
+        "players": 1186
       },
       {
         "turns": 14,
-        "players": 851
+        "players": 875
       },
       {
         "turns": 15,
-        "players": 612
+        "players": 622
       },
       {
         "turns": 16,
-        "players": 491
+        "players": 503
       },
       {
         "turns": 17,
-        "players": 363
+        "players": 372
       },
       {
         "turns": 18,
-        "players": 314
+        "players": 322
       },
       {
         "turns": 19,
-        "players": 254
+        "players": 258
       },
       {
         "turns": 20,
-        "players": 203
+        "players": 206
       },
       {
         "turns": 21,
-        "players": 157
+        "players": 158
       },
       {
         "turns": 22,
-        "players": 111
+        "players": 113
       },
       {
         "turns": 23,
-        "players": 117
+        "players": 119
       },
       {
         "turns": 24,
-        "players": 97
+        "players": 99
       },
       {
         "turns": 25,
-        "players": 77
+        "players": 79
       },
       {
         "turns": 26,
-        "players": 73
+        "players": 74
       },
       {
         "turns": 27,
@@ -134,15 +137,15 @@
       },
       {
         "turns": 30,
-        "players": 29
+        "players": 30
       },
       {
         "turns": 31,
-        "players": 32
+        "players": 33
       },
       {
         "turns": 32,
-        "players": 29
+        "players": 31
       },
       {
         "turns": 33,
@@ -162,7 +165,7 @@
       },
       {
         "turns": 37,
-        "players": 20
+        "players": 22
       },
       {
         "turns": 38,
@@ -182,7 +185,7 @@
       },
       {
         "turns": 42,
-        "players": 6
+        "players": 7
       },
       {
         "turns": 43,
@@ -198,7 +201,7 @@
       },
       {
         "turns": 46,
-        "players": 5
+        "players": 6
       },
       {
         "turns": 47,
@@ -210,7 +213,7 @@
       },
       {
         "turns": 49,
-        "players": 6
+        "players": 7
       },
       {
         "turns": 50,

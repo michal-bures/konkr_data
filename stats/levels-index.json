@@ -8,57 +8,57 @@
           "id": "intro1",
           "name": "Unwelcome guest",
           "numberInExpedition": 1,
-          "feedbackCount": 0,
-          "avgFeedback": null,
-          "positiveFeedbackCount": null,
+          "feedbackCount": 5,
+          "avgFeedback": 4.2,
+          "positiveFeedbackCount": 4,
           "outcomes": {
-            "lost": 288332,
+            "lost": 291045,
             "won-hard": 171,
-            "won-normal": 170319
+            "won-normal": 172205
           },
-          "totalPlayers": 458822
+          "totalPlayers": 463421
         },
         {
           "id": "l-tutorial2",
           "name": "Troublemaker",
           "numberInExpedition": 2,
-          "feedbackCount": 91,
+          "feedbackCount": 92,
           "avgFeedback": 4.49,
-          "positiveFeedbackCount": 81,
+          "positiveFeedbackCount": 82,
           "outcomes": {
-            "lost": 15079,
+            "lost": 15220,
             "won-hard": 138,
-            "won-normal": 136639
+            "won-normal": 138095
           },
-          "totalPlayers": 151856
+          "totalPlayers": 153453
         },
         {
           "id": "l-double-trouble",
           "name": "Double trouble",
           "numberInExpedition": 3,
-          "feedbackCount": 11602,
+          "feedbackCount": 11636,
           "avgFeedback": 4.35,
-          "positiveFeedbackCount": 9999,
+          "positiveFeedbackCount": 10027,
           "outcomes": {
-            "lost": 13143,
+            "lost": 13251,
             "won-hard": 17,
-            "won-normal": 102557
+            "won-normal": 103630
           },
-          "totalPlayers": 115717
+          "totalPlayers": 116898
         },
         {
           "id": "l-tutorial3",
           "name": "Reckoning",
           "numberInExpedition": 4,
-          "feedbackCount": 6458,
+          "feedbackCount": 6481,
           "avgFeedback": 4.53,
-          "positiveFeedbackCount": 5851,
+          "positiveFeedbackCount": 5871,
           "outcomes": {
-            "lost": 12660,
+            "lost": 12756,
             "won-hard": 15,
-            "won-normal": 79157
+            "won-normal": 80027
           },
-          "totalPlayers": 91832
+          "totalPlayers": 92798
         }
       ]
     },
@@ -70,127 +70,127 @@
           "id": "l-bottleneck",
           "name": "Bottleneck",
           "numberInExpedition": 1,
-          "feedbackCount": 3427,
+          "feedbackCount": 3443,
           "avgFeedback": 4.5,
-          "positiveFeedbackCount": 3075,
+          "positiveFeedbackCount": 3087,
           "outcomes": {
-            "lost": 7634,
-            "won-hard": 13034,
-            "won-normal": 48788
+            "lost": 7673,
+            "won-hard": 13145,
+            "won-normal": 49261
           },
-          "totalPlayers": 69456
+          "totalPlayers": 70079
         },
         {
           "id": "l-golden-lake",
           "name": "Glittering Lake",
           "numberInExpedition": 2,
-          "feedbackCount": 2732,
+          "feedbackCount": 2748,
           "avgFeedback": 4.53,
-          "positiveFeedbackCount": 2466,
+          "positiveFeedbackCount": 2477,
           "outcomes": {
-            "lost": 13512,
-            "won-hard": 12262,
-            "won-normal": 48539
+            "lost": 13630,
+            "won-hard": 12395,
+            "won-normal": 49078
           },
-          "totalPlayers": 74313
+          "totalPlayers": 75103
         },
         {
           "id": "l-ten-paces",
           "name": "Ten Paces",
           "numberInExpedition": 3,
-          "feedbackCount": 1947,
-          "avgFeedback": 4.13,
-          "positiveFeedbackCount": 1488,
+          "feedbackCount": 1960,
+          "avgFeedback": 4.12,
+          "positiveFeedbackCount": 1491,
           "outcomes": {
-            "lost": 11883,
-            "won-hard": 11970,
-            "won-normal": 39360
+            "lost": 11945,
+            "won-hard": 12084,
+            "won-normal": 39747
           },
-          "totalPlayers": 63213
+          "totalPlayers": 63776
         },
         {
           "id": "l-heritage",
           "name": "Heritage",
           "numberInExpedition": 4,
-          "feedbackCount": 2770,
+          "feedbackCount": 2782,
           "avgFeedback": 4.38,
-          "positiveFeedbackCount": 2371,
+          "positiveFeedbackCount": 2379,
           "outcomes": {
-            "lost": 13058,
-            "won-hard": 11455,
-            "won-normal": 40293
+            "lost": 13171,
+            "won-hard": 11569,
+            "won-normal": 40736
           },
-          "totalPlayers": 64806
+          "totalPlayers": 65476
         },
         {
           "id": "l-intro2",
           "name": "Unity",
           "numberInExpedition": 5,
-          "feedbackCount": 4262,
+          "feedbackCount": 4283,
           "avgFeedback": 4.46,
-          "positiveFeedbackCount": 3755,
+          "positiveFeedbackCount": 3769,
           "outcomes": {
-            "lost": 13303,
-            "won-hard": 14993,
-            "won-normal": 64506
+            "lost": 13417,
+            "won-hard": 15152,
+            "won-normal": 65229
           },
-          "totalPlayers": 92802
+          "totalPlayers": 93798
         },
         {
           "id": "l-khiro",
           "name": "Khirokitia",
           "numberInExpedition": 6,
-          "feedbackCount": 1771,
+          "feedbackCount": 1773,
           "avgFeedback": 4.44,
-          "positiveFeedbackCount": 1550,
+          "positiveFeedbackCount": 1552,
           "outcomes": {
-            "lost": 4234,
-            "won-hard": 8319,
-            "won-normal": 22232
+            "lost": 4262,
+            "won-hard": 8388,
+            "won-normal": 22453
           },
-          "totalPlayers": 34785
+          "totalPlayers": 35103
         },
         {
           "id": "l-rising-sun",
           "name": "Rising sun",
           "numberInExpedition": 7,
-          "feedbackCount": 1794,
+          "feedbackCount": 1800,
           "avgFeedback": 4.61,
-          "positiveFeedbackCount": 1645,
+          "positiveFeedbackCount": 1651,
           "outcomes": {
-            "lost": 3737,
-            "won-hard": 8078,
-            "won-normal": 20110
+            "lost": 3761,
+            "won-hard": 8153,
+            "won-normal": 20303
           },
-          "totalPlayers": 31925
+          "totalPlayers": 32217
         },
         {
           "id": "l-riverlands",
           "name": "Riverlands",
           "numberInExpedition": 8,
-          "feedbackCount": 1725,
+          "feedbackCount": 1728,
           "avgFeedback": 4.56,
-          "positiveFeedbackCount": 1583,
+          "positiveFeedbackCount": 1586,
           "outcomes": {
-            "lost": 5040,
-            "won-hard": 10600,
-            "won-normal": 34460
+            "lost": 5069,
+            "won-hard": 10706,
+            "won-normal": 34816
           },
-          "totalPlayers": 50100
+          "totalPlayers": 50591
         },
         {
           "id": "l-natives",
           "name": "Natives",
           "numberInExpedition": 9,
-          "feedbackCount": 1629,
+          "feedbackCount": 1631,
           "avgFeedback": 4.54,
-          "positiveFeedbackCount": 1480,
+          "positiveFeedbackCount": 1481,
           "outcomes": {
-            "lost": 4629,
-            "won-hard": 8306,
-            "won-normal": 21815
+            "lost": 4654,
+            "won-hard": 8382,
+            "won-normal": 22031
           },
-          "totalPlayers": 34750
+          "totalPlayers": 35067
         },
         {
           "id": "l-hinterlands",
@@ -200,207 +200,207 @@
           "avgFeedback": 4.31,
           "positiveFeedbackCount": 1344,
           "outcomes": {
-            "lost": 4373,
-            "won-hard": 7509,
-            "won-normal": 16893
+            "lost": 4404,
+            "won-hard": 7575,
+            "won-normal": 17051
           },
-          "totalPlayers": 28775
+          "totalPlayers": 29030
         },
         {
           "id": "l-crusade",
           "name": "Crusade",
           "numberInExpedition": 11,
-          "feedbackCount": 1946,
-          "avgFeedback": 4.15,
-          "positiveFeedbackCount": 1509,
+          "feedbackCount": 1959,
+          "avgFeedback": 4.14,
+          "positiveFeedbackCount": 1518,
           "outcomes": {
-            "lost": 10780,
-            "won-hard": 9350,
-            "won-normal": 25695
+            "lost": 10873,
+            "won-hard": 9441,
+            "won-normal": 25981
           },
-          "totalPlayers": 45825
+          "totalPlayers": 46295
         },
         {
           "id": "l-chalki",
           "name": "Chalki",
           "numberInExpedition": 12,
-          "feedbackCount": 1393,
+          "feedbackCount": 1395,
           "avgFeedback": 4.4,
-          "positiveFeedbackCount": 1203,
+          "positiveFeedbackCount": 1204,
           "outcomes": {
-            "lost": 4719,
-            "won-hard": 7690,
-            "won-normal": 18725
+            "lost": 4757,
+            "won-hard": 7755,
+            "won-normal": 18907
           },
-          "totalPlayers": 31134
+          "totalPlayers": 31419
         },
         {
           "id": "l-bohemia",
           "name": "Milk and Honey",
           "numberInExpedition": 13,
-          "feedbackCount": 1416,
+          "feedbackCount": 1422,
           "avgFeedback": 4.6,
-          "positiveFeedbackCount": 1304,
+          "positiveFeedbackCount": 1310,
           "outcomes": {
-            "lost": 4234,
-            "won-hard": 8507,
-            "won-normal": 24318
+            "lost": 4279,
+            "won-hard": 8589,
+            "won-normal": 24589
           },
-          "totalPlayers": 37059
+          "totalPlayers": 37457
         },
         {
           "id": "l-breakthrough",
           "name": "Breakthrough",
           "numberInExpedition": 14,
-          "feedbackCount": 1747,
+          "feedbackCount": 1749,
           "avgFeedback": 4.41,
-          "positiveFeedbackCount": 1504,
+          "positiveFeedbackCount": 1505,
           "outcomes": {
-            "lost": 3641,
-            "won-hard": 7631,
-            "won-normal": 18664
+            "lost": 3669,
+            "won-hard": 7697,
+            "won-normal": 18829
           },
-          "totalPlayers": 29936
+          "totalPlayers": 30195
         },
         {
           "id": "l-hideouts",
           "name": "Hideouts",
           "numberInExpedition": 15,
-          "feedbackCount": 1301,
+          "feedbackCount": 1307,
           "avgFeedback": 4.58,
-          "positiveFeedbackCount": 1192,
+          "positiveFeedbackCount": 1198,
           "outcomes": {
-            "lost": 3803,
-            "won-hard": 7947,
-            "won-normal": 22293
+            "lost": 3835,
+            "won-hard": 8013,
+            "won-normal": 22533
           },
-          "totalPlayers": 34043
+          "totalPlayers": 34381
         },
         {
           "id": "l-meadows",
           "name": "Meadows",
           "numberInExpedition": 16,
-          "feedbackCount": 1376,
+          "feedbackCount": 1382,
           "avgFeedback": 4.55,
-          "positiveFeedbackCount": 1246,
+          "positiveFeedbackCount": 1251,
           "outcomes": {
-            "lost": 3816,
-            "won-hard": 7798,
-            "won-normal": 22149
+            "lost": 3847,
+            "won-hard": 7874,
+            "won-normal": 22397
           },
-          "totalPlayers": 33763
+          "totalPlayers": 34118
         },
         {
           "id": "l-midas",
           "name": "Midas",
           "numberInExpedition": 17,
-          "feedbackCount": 1336,
+          "feedbackCount": 1339,
           "avgFeedback": 4.45,
-          "positiveFeedbackCount": 1176,
+          "positiveFeedbackCount": 1178,
           "outcomes": {
-            "lost": 5766,
-            "won-hard": 7267,
-            "won-normal": 17126
+            "lost": 5804,
+            "won-hard": 7330,
+            "won-normal": 17286
           },
-          "totalPlayers": 30159
+          "totalPlayers": 30420
         },
         {
           "id": "l-maze",
           "name": "Maze",
           "numberInExpedition": 18,
-          "feedbackCount": 1334,
+          "feedbackCount": 1339,
           "avgFeedback": 4.27,
-          "positiveFeedbackCount": 1094,
+          "positiveFeedbackCount": 1098,
           "outcomes": {
-            "lost": 6152,
-            "won-hard": 7228,
-            "won-normal": 18616
+            "lost": 6195,
+            "won-hard": 7297,
+            "won-normal": 18821
           },
-          "totalPlayers": 31996
+          "totalPlayers": 32313
         },
         {
           "id": "l-geryon",
           "name": "Geryon",
           "numberInExpedition": 19,
-          "feedbackCount": 1084,
+          "feedbackCount": 1087,
           "avgFeedback": 4.55,
-          "positiveFeedbackCount": 981,
+          "positiveFeedbackCount": 983,
           "outcomes": {
-            "lost": 2725,
-            "won-hard": 6895,
-            "won-normal": 15074
+            "lost": 2746,
+            "won-hard": 6955,
+            "won-normal": 15205
           },
-          "totalPlayers": 24694
+          "totalPlayers": 24906
         },
         {
           "id": "l-soleada",
           "name": "Soleada",
           "numberInExpedition": 20,
-          "feedbackCount": 1126,
+          "feedbackCount": 1128,
           "avgFeedback": 4.49,
-          "positiveFeedbackCount": 1003,
+          "positiveFeedbackCount": 1005,
           "outcomes": {
-            "lost": 1885,
-            "won-hard": 6445,
-            "won-normal": 13229
+            "lost": 1893,
+            "won-hard": 6497,
+            "won-normal": 13353
           },
-          "totalPlayers": 21559
+          "totalPlayers": 21743
         },
         {
           "id": "l-yang",
           "name": "Yang",
           "numberInExpedition": 21,
-          "feedbackCount": 1120,
+          "feedbackCount": 1125,
           "avgFeedback": 4.45,
-          "positiveFeedbackCount": 973,
+          "positiveFeedbackCount": 978,
           "outcomes": {
-            "lost": 3540,
-            "won-hard": 6944,
-            "won-normal": 16586
+            "lost": 3566,
+            "won-hard": 7016,
+            "won-normal": 16763
           },
-          "totalPlayers": 27070
+          "totalPlayers": 27345
         },
         {
           "id": "l-divide-and-konkr",
           "name": "Divide and Konkr",
           "numberInExpedition": 22,
-          "feedbackCount": 1142,
-          "avgFeedback": 4.36,
+          "feedbackCount": 1144,
+          "avgFeedback": 4.35,
           "positiveFeedbackCount": 962,
           "outcomes": {
-            "lost": 3656,
-            "won-hard": 6336,
-            "won-normal": 12303
+            "lost": 3675,
+            "won-hard": 6387,
+            "won-normal": 12425
           },
-          "totalPlayers": 22295
+          "totalPlayers": 22487
         },
         {
           "id": "l-port-royale",
           "name": "Port Royale",
           "numberInExpedition": 23,
-          "feedbackCount": 1061,
+          "feedbackCount": 1063,
           "avgFeedback": 4.55,
-          "positiveFeedbackCount": 964,
+          "positiveFeedbackCount": 966,
           "outcomes": {
-            "lost": 2994,
-            "won-hard": 7019,
-            "won-normal": 15980
+            "lost": 3017,
+            "won-hard": 7092,
+            "won-normal": 16155
           },
-          "totalPlayers": 25993
+          "totalPlayers": 26264
         },
         {
           "id": "l-rekonkrista",
           "name": "Rekonkrista",
           "numberInExpedition": 24,
-          "feedbackCount": 1154,
+          "feedbackCount": 1156,
           "avgFeedback": 4.59,
-          "positiveFeedbackCount": 1055,
+          "positiveFeedbackCount": 1057,
           "outcomes": {
-            "lost": 1839,
-            "won-hard": 6995,
-            "won-normal": 15174
+            "lost": 1847,
+            "won-hard": 7055,
+            "won-normal": 15311
           },
-          "totalPlayers": 24008
+          "totalPlayers": 24213
         },
         {
           "id": "l-canyonero",
@@ -410,39 +410,39 @@
           "avgFeedback": 4.67,
           "positiveFeedbackCount": 905,
           "outcomes": {
-            "lost": 899,
-            "won-hard": 6375,
-            "won-normal": 12241
+            "lost": 906,
+            "won-hard": 6423,
+            "won-normal": 12346
           },
-          "totalPlayers": 19515
+          "totalPlayers": 19675
         },
         {
           "id": "l-great-lakes",
           "name": "Great lakes",
           "numberInExpedition": 26,
-          "feedbackCount": 1018,
+          "feedbackCount": 1023,
           "avgFeedback": 4.57,
-          "positiveFeedbackCount": 920,
+          "positiveFeedbackCount": 925,
           "outcomes": {
-            "lost": 2896,
-            "won-hard": 6537,
-            "won-normal": 14811
+            "lost": 2924,
+            "won-hard": 6606,
+            "won-normal": 14972
           },
-          "totalPlayers": 24244
+          "totalPlayers": 24502
         },
         {
           "id": "l-dansui",
           "name": "Dansui",
           "numberInExpedition": 27,
-          "feedbackCount": 988,
-          "avgFeedback": 4.46,
+          "feedbackCount": 989,
+          "avgFeedback": 4.45,
           "positiveFeedbackCount": 863,
           "outcomes": {
-            "lost": 2642,
-            "won-hard": 6155,
-            "won-normal": 12232
+            "lost": 2649,
+            "won-hard": 6202,
+            "won-normal": 12350
           },
-          "totalPlayers": 21029
+          "totalPlayers": 21201
         },
         {
           "id": "l-tricero",
@@ -452,25 +452,25 @@
           "avgFeedback": 4.3,
           "positiveFeedbackCount": 1001,
           "outcomes": {
-            "lost": 5637,
-            "won-hard": 6164,
-            "won-normal": 12126
+            "lost": 5666,
+            "won-hard": 6218,
+            "won-normal": 12254
           },
-          "totalPlayers": 23927
+          "totalPlayers": 24138
         },
         {
           "id": "l-furor",
           "name": "Furor",
           "numberInExpedition": 29,
-          "feedbackCount": 1034,
+          "feedbackCount": 1036,
           "avgFeedback": 4.62,
-          "positiveFeedbackCount": 961,
+          "positiveFeedbackCount": 963,
           "outcomes": {
-            "lost": 1258,
-            "won-hard": 6635,
-            "won-normal": 14486
+            "lost": 1266,
+            "won-hard": 6701,
+            "won-normal": 14637
           },
-          "totalPlayers": 22379
+          "totalPlayers": 22604
         },
         {
           "id": "l-gladius",
@@ -480,53 +480,53 @@
           "avgFeedback": 4.67,
           "positiveFeedbackCount": 1014,
           "outcomes": {
-            "lost": 1177,
-            "won-hard": 6171,
-            "won-normal": 11874
+            "lost": 1186,
+            "won-hard": 6224,
+            "won-normal": 11981
           },
-          "totalPlayers": 19222
+          "totalPlayers": 19391
         },
         {
           "id": "l-orchard",
           "name": "Orchard",
           "numberInExpedition": 31,
-          "feedbackCount": 901,
+          "feedbackCount": 904,
           "avgFeedback": 4.53,
-          "positiveFeedbackCount": 803,
+          "positiveFeedbackCount": 805,
           "outcomes": {
-            "lost": 1880,
-            "won-hard": 5569,
-            "won-normal": 10341
+            "lost": 1881,
+            "won-hard": 5627,
+            "won-normal": 10433
           },
-          "totalPlayers": 17790
+          "totalPlayers": 17941
         },
         {
           "id": "l-strife",
           "name": "Strife",
           "numberInExpedition": 32,
-          "feedbackCount": 935,
+          "feedbackCount": 936,
           "avgFeedback": 4.61,
-          "positiveFeedbackCount": 867,
+          "positiveFeedbackCount": 868,
           "outcomes": {
-            "lost": 1521,
-            "won-hard": 6394,
-            "won-normal": 13670
+            "lost": 1535,
+            "won-hard": 6463,
+            "won-normal": 13815
           },
-          "totalPlayers": 21585
+          "totalPlayers": 21813
         },
         {
           "id": "l-elvenpath",
           "name": "Elvenpath",
           "numberInExpedition": 33,
-          "feedbackCount": 897,
+          "feedbackCount": 898,
           "avgFeedback": 4.36,
-          "positiveFeedbackCount": 759,
+          "positiveFeedbackCount": 760,
           "outcomes": {
-            "lost": 2621,
-            "won-hard": 5373,
-            "won-normal": 10477
+            "lost": 2637,
+            "won-hard": 5423,
+            "won-normal": 10573
           },
-          "totalPlayers": 18471
+          "totalPlayers": 18633
         },
         {
           "id": "l-swordclash",
@@ -536,25 +536,25 @@
           "avgFeedback": 4.64,
           "positiveFeedbackCount": 834,
           "outcomes": {
-            "lost": 949,
-            "won-hard": 6087,
-            "won-normal": 11552
+            "lost": 956,
+            "won-hard": 6139,
+            "won-normal": 11655
           },
-          "totalPlayers": 18588
+          "totalPlayers": 18750
         },
         {
           "id": "l-balanguera",
           "name": "Balanguera",
           "numberInExpedition": 35,
-          "feedbackCount": 908,
+          "feedbackCount": 909,
           "avgFeedback": 4.49,
-          "positiveFeedbackCount": 816,
+          "positiveFeedbackCount": 817,
           "outcomes": {
-            "lost": 2323,
-            "won-hard": 7281,
-            "won-normal": 13249
+            "lost": 2333,
+            "won-hard": 7349,
+            "won-normal": 13383
           },
-          "totalPlayers": 22853
+          "totalPlayers": 23065
         },
         {
           "id": "l-wandering-knight",
@@ -564,25 +564,25 @@
           "avgFeedback": 4.49,
           "positiveFeedbackCount": 850,
           "outcomes": {
-            "lost": 783,
-            "won-hard": 6178,
-            "won-normal": 11895
+            "lost": 785,
+            "won-hard": 6229,
+            "won-normal": 12004
           },
-          "totalPlayers": 18856
+          "totalPlayers": 19018
         },
         {
           "id": "l-sherwood",
           "name": "Sherwood",
           "numberInExpedition": 37,
-          "feedbackCount": 983,
+          "feedbackCount": 985,
           "avgFeedback": 4.46,
-          "positiveFeedbackCount": 860,
+          "positiveFeedbackCount": 861,
           "outcomes": {
-            "lost": 2905,
-            "won-hard": 5827,
-            "won-normal": 12046
+            "lost": 2922,
+            "won-hard": 5888,
+            "won-normal": 12181
           },
-          "totalPlayers": 20778
+          "totalPlayers": 20991
         },
         {
           "id": "l-hard-landing",
@@ -592,11 +592,11 @@
           "avgFeedback": 4.59,
           "positiveFeedbackCount": 795,
           "outcomes": {
-            "lost": 1025,
-            "won-hard": 6281,
-            "won-normal": 12929
+            "lost": 1035,
+            "won-hard": 6342,
+            "won-normal": 13062
           },
-          "totalPlayers": 20235
+          "totalPlayers": 20439
         },
         {
           "id": "l-fjords",
@@ -606,11 +606,11 @@
           "avgFeedback": 4.55,
           "positiveFeedbackCount": 733,
           "outcomes": {
-            "lost": 961,
-            "won-hard": 5836,
-            "won-normal": 10800
+            "lost": 971,
+            "won-hard": 5888,
+            "won-normal": 10898
           },
-          "totalPlayers": 17597
+          "totalPlayers": 17757
         },
         {
           "id": "l-takiko",
@@ -620,11 +620,11 @@
           "avgFeedback": 4.45,
           "positiveFeedbackCount": 766,
           "outcomes": {
-            "lost": 2261,
-            "won-hard": 5793,
-            "won-normal": 12038
+            "lost": 2270,
+            "won-hard": 5848,
+            "won-normal": 12161
           },
-          "totalPlayers": 20092
+          "totalPlayers": 20279
         },
         {
           "id": "l-ashes",
@@ -634,67 +634,67 @@
           "avgFeedback": 4.6,
           "positiveFeedbackCount": 829,
           "outcomes": {
-            "lost": 940,
-            "won-hard": 5705,
-            "won-normal": 10906
+            "lost": 948,
+            "won-hard": 5762,
+            "won-normal": 10999
           },
-          "totalPlayers": 17551
+          "totalPlayers": 17709
         },
         {
           "id": "l-winter-is-coming",
           "name": "Let the Winter Come",
           "numberInExpedition": 42,
-          "feedbackCount": 1031,
-          "avgFeedback": 4.31,
-          "positiveFeedbackCount": 844,
+          "feedbackCount": 1034,
+          "avgFeedback": 4.3,
+          "positiveFeedbackCount": 845,
           "outcomes": {
-            "lost": 3093,
-            "won-hard": 5397,
-            "won-normal": 9535
+            "lost": 3109,
+            "won-hard": 5446,
+            "won-normal": 9617
           },
-          "totalPlayers": 18025
+          "totalPlayers": 18172
         },
         {
           "id": "l-desert",
           "name": "Desert rush",
           "numberInExpedition": 43,
-          "feedbackCount": 842,
+          "feedbackCount": 844,
           "avgFeedback": 4.49,
-          "positiveFeedbackCount": 742,
+          "positiveFeedbackCount": 743,
           "outcomes": {
-            "lost": 1698,
-            "won-hard": 5703,
-            "won-normal": 10898
+            "lost": 1704,
+            "won-hard": 5761,
+            "won-normal": 10991
           },
-          "totalPlayers": 18299
+          "totalPlayers": 18456
         },
         {
           "id": "l-end-times",
           "name": "End times",
           "numberInExpedition": 44,
-          "feedbackCount": 865,
+          "feedbackCount": 867,
           "avgFeedback": 4.63,
-          "positiveFeedbackCount": 804,
+          "positiveFeedbackCount": 806,
           "outcomes": {
-            "lost": 1055,
-            "won-hard": 5446,
-            "won-normal": 9360
+            "lost": 1062,
+            "won-hard": 5498,
+            "won-normal": 9444
           },
-          "totalPlayers": 15861
+          "totalPlayers": 16004
         },
         {
           "id": "megamap",
           "name": "Continental",
           "numberInExpedition": 45,
-          "feedbackCount": 914,
+          "feedbackCount": 915,
           "avgFeedback": 4.61,
-          "positiveFeedbackCount": 842,
+          "positiveFeedbackCount": 843,
           "outcomes": {
-            "lost": 2069,
-            "won-hard": 5374,
-            "won-normal": 10984
+            "lost": 2075,
+            "won-hard": 5430,
+            "won-normal": 11106
           },
-          "totalPlayers": 18427
+          "totalPlayers": 18611
         },
         {
           "id": "l-hourglass",
@@ -704,11 +704,11 @@
           "avgFeedback": 4.41,
           "positiveFeedbackCount": 835,
           "outcomes": {
-            "lost": 2428,
-            "won-hard": 5397,
-            "won-normal": 9804
+            "lost": 2439,
+            "won-hard": 5451,
+            "won-normal": 9889
           },
-          "totalPlayers": 17629
+          "totalPlayers": 17779
         },
         {
           "id": "l-outreach",
@@ -718,11 +718,11 @@
           "avgFeedback": 4.51,
           "positiveFeedbackCount": 768,
           "outcomes": {
-            "lost": 872,
-            "won-hard": 5108,
-            "won-normal": 9512
+            "lost": 877,
+            "won-hard": 5155,
+            "won-normal": 9596
           },
-          "totalPlayers": 15492
+          "totalPlayers": 15628
         },
         {
           "id": "l-entrenchment",
@@ -732,39 +732,39 @@
           "avgFeedback": 4.5,
           "positiveFeedbackCount": 730,
           "outcomes": {
-            "lost": 1385,
-            "won-hard": 5484,
-            "won-normal": 10816
+            "lost": 1395,
+            "won-hard": 5536,
+            "won-normal": 10926
           },
-          "totalPlayers": 17685
+          "totalPlayers": 17857
         },
         {
           "id": "l-unrest",
           "name": "Unrest",
           "numberInExpedition": 49,
-          "feedbackCount": 832,
+          "feedbackCount": 833,
           "avgFeedback": 4.62,
-          "positiveFeedbackCount": 771,
+          "positiveFeedbackCount": 772,
           "outcomes": {
-            "lost": 1636,
-            "won-hard": 5164,
-            "won-normal": 9567
+            "lost": 1640,
+            "won-hard": 5212,
+            "won-normal": 9655
           },
-          "totalPlayers": 16367
+          "totalPlayers": 16507
         },
         {
           "id": "l-fiefdoms",
           "name": "Fiefdoms",
           "numberInExpedition": 50,
-          "feedbackCount": 785,
+          "feedbackCount": 786,
           "avgFeedback": 4.58,
-          "positiveFeedbackCount": 718,
+          "positiveFeedbackCount": 719,
           "outcomes": {
-            "lost": 961,
-            "won-hard": 5520,
-            "won-normal": 11050
+            "lost": 974,
+            "won-hard": 5573,
+            "won-normal": 11161
           },
-          "totalPlayers": 17531
+          "totalPlayers": 17708
         },
         {
           "id": "l-triage",
@@ -774,11 +774,11 @@
           "avgFeedback": 4.62,
           "positiveFeedbackCount": 671,
           "outcomes": {
-            "lost": 965,
-            "won-hard": 5261,
-            "won-normal": 9529
+            "lost": 973,
+            "won-hard": 5306,
+            "won-normal": 9615
           },
-          "totalPlayers": 15755
+          "totalPlayers": 15894
         },
         {
           "id": "l-red-river",
@@ -788,11 +788,11 @@
           "avgFeedback": 4.51,
           "positiveFeedbackCount": 664,
           "outcomes": {
-            "lost": 703,
-            "won-hard": 5152,
-            "won-normal": 9213
+            "lost": 707,
+            "won-hard": 5197,
+            "won-normal": 9293
           },
-          "totalPlayers": 15068
+          "totalPlayers": 15197
         },
         {
           "id": "l-spoils-of-war",
@@ -802,11 +802,11 @@
           "avgFeedback": 4.39,
           "positiveFeedbackCount": 645,
           "outcomes": {
-            "lost": 1709,
-            "won-hard": 5024,
-            "won-normal": 9052
+            "lost": 1706,
+            "won-hard": 5066,
+            "won-normal": 9130
           },
-          "totalPlayers": 15785
+          "totalPlayers": 15902
         },
         {
           "id": "l-orissia",
@@ -816,25 +816,25 @@
           "avgFeedback": 4.62,
           "positiveFeedbackCount": 762,
           "outcomes": {
-            "lost": 1369,
-            "won-hard": 5483,
-            "won-normal": 10622
+            "lost": 1378,
+            "won-hard": 5539,
+            "won-normal": 10727
           },
-          "totalPlayers": 17474
+          "totalPlayers": 17644
         },
         {
           "id": "l-wotje",
           "name": "Wotje",
           "numberInExpedition": 55,
-          "feedbackCount": 738,
+          "feedbackCount": 740,
           "avgFeedback": 4.47,
-          "positiveFeedbackCount": 655,
+          "positiveFeedbackCount": 657,
           "outcomes": {
-            "lost": 1148,
-            "won-hard": 5058,
-            "won-normal": 9265
+            "lost": 1165,
+            "won-hard": 5104,
+            "won-normal": 9349
           },
-          "totalPlayers": 15471
+          "totalPlayers": 15618
         },
         {
           "id": "l-expansion",
@@ -844,53 +844,53 @@
           "avgFeedback": 4.58,
           "positiveFeedbackCount": 671,
           "outcomes": {
-            "lost": 1151,
-            "won-hard": 4961,
-            "won-normal": 9139
+            "lost": 1161,
+            "won-hard": 5001,
+            "won-normal": 9215
           },
-          "totalPlayers": 15251
+          "totalPlayers": 15377
         },
         {
           "id": "l-enclaves",
           "name": "Enclaves",
           "numberInExpedition": 57,
-          "feedbackCount": 794,
+          "feedbackCount": 795,
           "avgFeedback": 4.49,
-          "positiveFeedbackCount": 701,
+          "positiveFeedbackCount": 702,
           "outcomes": {
-            "lost": 1635,
-            "won-hard": 5260,
-            "won-normal": 10488
+            "lost": 1646,
+            "won-hard": 5318,
+            "won-normal": 10598
           },
-          "totalPlayers": 17383
+          "totalPlayers": 17562
         },
         {
           "id": "l-ride-out",
           "name": "Ride Out",
           "numberInExpedition": 58,
-          "feedbackCount": 717,
+          "feedbackCount": 718,
           "avgFeedback": 4.49,
-          "positiveFeedbackCount": 647,
+          "positiveFeedbackCount": 648,
           "outcomes": {
-            "lost": 871,
-            "won-hard": 5069,
-            "won-normal": 9186
+            "lost": 879,
+            "won-hard": 5118,
+            "won-normal": 9270
           },
-          "totalPlayers": 15126
+          "totalPlayers": 15267
         },
         {
           "id": "l-humbridge",
           "name": "Humbridge",
           "numberInExpedition": 59,
-          "feedbackCount": 733,
+          "feedbackCount": 734,
           "avgFeedback": 4.42,
-          "positiveFeedbackCount": 632,
+          "positiveFeedbackCount": 633,
           "outcomes": {
-            "lost": 1330,
-            "won-hard": 4892,
-            "won-normal": 8557
+            "lost": 1339,
+            "won-hard": 4938,
+            "won-normal": 8639
           },
-          "totalPlayers": 14779
+          "totalPlayers": 14916
         },
         {
           "id": "l-hillfort-v2",
@@ -900,25 +900,25 @@
           "avgFeedback": 4.57,
           "positiveFeedbackCount": 707,
           "outcomes": {
-            "lost": 1138,
-            "won-hard": 5015,
-            "won-normal": 9380
+            "lost": 1148,
+            "won-hard": 5068,
+            "won-normal": 9480
           },
-          "totalPlayers": 15533
+          "totalPlayers": 15696
         },
         {
           "id": "l-pelleas",
           "name": "Pelleas",
           "numberInExpedition": 61,
-          "feedbackCount": 830,
-          "avgFeedback": 4.57,
-          "positiveFeedbackCount": 762,
+          "feedbackCount": 831,
+          "avgFeedback": 4.56,
+          "positiveFeedbackCount": 763,
           "outcomes": {
-            "lost": 1533,
-            "won-hard": 5235,
-            "won-normal": 10107
+            "lost": 1532,
+            "won-hard": 5297,
+            "won-normal": 10221
           },
-          "totalPlayers": 16875
+          "totalPlayers": 17050
         },
         {
           "id": "l-jotunheim-v2",
@@ -928,53 +928,53 @@
           "avgFeedback": 4.53,
           "positiveFeedbackCount": 712,
           "outcomes": {
-            "lost": 1403,
-            "won-hard": 5132,
-            "won-normal": 10118
+            "lost": 1410,
+            "won-hard": 5189,
+            "won-normal": 10227
           },
-          "totalPlayers": 16653
+          "totalPlayers": 16826
         },
         {
           "id": "l-silkroad",
           "name": "Silk Road",
           "numberInExpedition": 63,
-          "feedbackCount": 754,
+          "feedbackCount": 755,
           "avgFeedback": 4.61,
-          "positiveFeedbackCount": 694,
+          "positiveFeedbackCount": 695,
           "outcomes": {
-            "lost": 1541,
-            "won-hard": 4973,
-            "won-normal": 9334
+            "lost": 1551,
+            "won-hard": 5022,
+            "won-normal": 9439
           },
-          "totalPlayers": 15848
+          "totalPlayers": 16012
         },
         {
           "id": "l-graggle",
           "name": "Graggle Island",
           "numberInExpedition": 64,
-          "feedbackCount": 781,
+          "feedbackCount": 782,
           "avgFeedback": 4.59,
-          "positiveFeedbackCount": 717,
+          "positiveFeedbackCount": 718,
           "outcomes": {
-            "lost": 1852,
-            "won-hard": 4987,
-            "won-normal": 9072
+            "lost": 1861,
+            "won-hard": 5043,
+            "won-normal": 9171
           },
-          "totalPlayers": 15911
+          "totalPlayers": 16075
         },
         {
           "id": "l-promised-land",
           "name": "Promised land",
           "numberInExpedition": 65,
-          "feedbackCount": 866,
+          "feedbackCount": 867,
           "avgFeedback": 4.55,
-          "positiveFeedbackCount": 777,
+          "positiveFeedbackCount": 778,
           "outcomes": {
-            "lost": 2518,
-            "won-hard": 5255,
-            "won-normal": 9596
+            "lost": 2536,
+            "won-hard": 5309,
+            "won-normal": 9700
           },
-          "totalPlayers": 17369
+          "totalPlayers": 17545
         }
       ]
     },
@@ -986,183 +986,183 @@
           "id": "l-volcano",
           "name": "Eruption",
           "numberInExpedition": 1,
-          "feedbackCount": 1305,
-          "avgFeedback": 4.1,
-          "positiveFeedbackCount": 1013,
+          "feedbackCount": 1314,
+          "avgFeedback": 4.09,
+          "positiveFeedbackCount": 1017,
           "outcomes": {
-            "lost": 13483,
-            "won-hard": 6497,
-            "won-normal": 13559
+            "lost": 13574,
+            "won-hard": 6536,
+            "won-normal": 13682
           },
-          "totalPlayers": 33539
+          "totalPlayers": 33792
         },
         {
           "id": "l-parched-empire",
           "name": "Parched Empire",
           "numberInExpedition": 2,
-          "feedbackCount": 825,
+          "feedbackCount": 827,
           "avgFeedback": 4.53,
-          "positiveFeedbackCount": 747,
+          "positiveFeedbackCount": 749,
           "outcomes": {
-            "lost": 2301,
-            "won-hard": 5380,
-            "won-normal": 8877
+            "lost": 2315,
+            "won-hard": 5427,
+            "won-normal": 8952
           },
-          "totalPlayers": 16558
+          "totalPlayers": 16694
         },
         {
           "id": "l-resistance",
           "name": "Resistance",
           "numberInExpedition": 3,
-          "feedbackCount": 814,
+          "feedbackCount": 818,
           "avgFeedback": 4.47,
-          "positiveFeedbackCount": 717,
+          "positiveFeedbackCount": 720,
           "outcomes": {
-            "lost": 3552,
-            "won-hard": 5583,
-            "won-normal": 10277
+            "lost": 3568,
+            "won-hard": 5617,
+            "won-normal": 10382
           },
-          "totalPlayers": 19412
+          "totalPlayers": 19567
         },
         {
           "id": "l-sedition",
           "name": "Sedition",
           "numberInExpedition": 4,
-          "feedbackCount": 795,
+          "feedbackCount": 796,
           "avgFeedback": 4.21,
-          "positiveFeedbackCount": 643,
+          "positiveFeedbackCount": 644,
           "outcomes": {
-            "lost": 3005,
-            "won-hard": 4904,
-            "won-normal": 7088
+            "lost": 3022,
+            "won-hard": 4940,
+            "won-normal": 7155
           },
-          "totalPlayers": 14997
+          "totalPlayers": 15117
         },
         {
           "id": "l-uprising2",
           "name": "Rise Up!",
           "numberInExpedition": 5,
-          "feedbackCount": 821,
+          "feedbackCount": 824,
           "avgFeedback": 4.5,
-          "positiveFeedbackCount": 725,
+          "positiveFeedbackCount": 727,
           "outcomes": {
-            "lost": 2998,
-            "won-hard": 4912,
-            "won-normal": 8893
+            "lost": 3020,
+            "won-hard": 4939,
+            "won-normal": 8987
           },
-          "totalPlayers": 16803
+          "totalPlayers": 16946
         },
         {
           "id": "l-new-world",
           "name": "Brave New World",
           "numberInExpedition": 6,
-          "feedbackCount": 771,
+          "feedbackCount": 774,
           "avgFeedback": 4.43,
-          "positiveFeedbackCount": 665,
+          "positiveFeedbackCount": 668,
           "outcomes": {
-            "lost": 3125,
-            "won-hard": 4583,
-            "won-normal": 7358
+            "lost": 3147,
+            "won-hard": 4622,
+            "won-normal": 7437
           },
-          "totalPlayers": 15066
+          "totalPlayers": 15206
         },
         {
           "id": "l-greed",
           "name": "Greed",
           "numberInExpedition": 7,
-          "feedbackCount": 607,
-          "avgFeedback": 4.34,
-          "positiveFeedbackCount": 509,
+          "feedbackCount": 608,
+          "avgFeedback": 4.35,
+          "positiveFeedbackCount": 510,
           "outcomes": {
-            "lost": 2950,
-            "won-hard": 5001,
-            "won-normal": 5450
+            "lost": 2978,
+            "won-hard": 5028,
+            "won-normal": 5504
           },
-          "totalPlayers": 13401
+          "totalPlayers": 13510
         },
         {
           "id": "l-riposte",
           "name": "Riposte",
           "numberInExpedition": 8,
-          "feedbackCount": 838,
-          "avgFeedback": 4.38,
-          "positiveFeedbackCount": 705,
+          "feedbackCount": 841,
+          "avgFeedback": 4.37,
+          "positiveFeedbackCount": 706,
           "outcomes": {
-            "lost": 2174,
-            "won-hard": 4540,
-            "won-normal": 6467
+            "lost": 2188,
+            "won-hard": 4574,
+            "won-normal": 6532
           },
-          "totalPlayers": 13181
+          "totalPlayers": 13294
         },
         {
           "id": "l-orris",
           "name": "Orris",
           "numberInExpedition": 9,
-          "feedbackCount": 569,
+          "feedbackCount": 570,
           "avgFeedback": 4.64,
-          "positiveFeedbackCount": 531,
+          "positiveFeedbackCount": 532,
           "outcomes": {
-            "lost": 1263,
-            "won-hard": 4773,
-            "won-normal": 6322
+            "lost": 1270,
+            "won-hard": 4804,
+            "won-normal": 6381
           },
-          "totalPlayers": 12358
+          "totalPlayers": 12455
         },
         {
           "id": "l-snail",
           "name": "Snail trail",
           "numberInExpedition": 10,
-          "feedbackCount": 747,
-          "avgFeedback": 4.31,
-          "positiveFeedbackCount": 618,
+          "feedbackCount": 749,
+          "avgFeedback": 4.32,
+          "positiveFeedbackCount": 620,
           "outcomes": {
-            "lost": 2062,
-            "won-hard": 4466,
-            "won-normal": 6779
+            "lost": 2077,
+            "won-hard": 4496,
+            "won-normal": 6847
           },
-          "totalPlayers": 13307
+          "totalPlayers": 13420
         },
         {
           "id": "l-badlands",
           "name": "Badlands",
           "numberInExpedition": 11,
-          "feedbackCount": 671,
+          "feedbackCount": 672,
           "avgFeedback": 4.61,
-          "positiveFeedbackCount": 621,
+          "positiveFeedbackCount": 622,
           "outcomes": {
-            "lost": 1881,
-            "won-hard": 4667,
-            "won-normal": 7788
+            "lost": 1895,
+            "won-hard": 4698,
+            "won-normal": 7868
           },
-          "totalPlayers": 14336
+          "totalPlayers": 14461
         },
         {
           "id": "l-mortis",
           "name": "Mortis",
           "numberInExpedition": 12,
-          "feedbackCount": 770,
+          "feedbackCount": 772,
           "avgFeedback": 4.4,
-          "positiveFeedbackCount": 653,
+          "positiveFeedbackCount": 655,
           "outcomes": {
-            "lost": 1836,
-            "won-hard": 4571,
-            "won-normal": 6030
+            "lost": 1858,
+            "won-hard": 4607,
+            "won-normal": 6083
           },
-          "totalPlayers": 12437
+          "totalPlayers": 12548
         },
         {
           "id": "l-overcrest",
           "name": "Overcrest",
           "numberInExpedition": 13,
-          "feedbackCount": 663,
-          "avgFeedback": 4.63,
-          "positiveFeedbackCount": 616,
+          "feedbackCount": 665,
+          "avgFeedback": 4.64,
+          "positiveFeedbackCount": 618,
           "outcomes": {
-            "lost": 662,
-            "won-hard": 4070,
-            "won-normal": 6091
+            "lost": 664,
+            "won-hard": 4113,
+            "won-normal": 6144
           },
-          "totalPlayers": 10823
+          "totalPlayers": 10921
         },
         {
           "id": "l-strongholds",
@@ -1172,25 +1172,25 @@
           "avgFeedback": 4.3,
           "positiveFeedbackCount": 590,
           "outcomes": {
-            "lost": 2793,
-            "won-hard": 4253,
-            "won-normal": 7071
+            "lost": 2799,
+            "won-hard": 4289,
+            "won-normal": 7146
           },
-          "totalPlayers": 14117
+          "totalPlayers": 14234
         },
         {
           "id": "l-spica",
           "name": "Spica",
           "numberInExpedition": 15,
-          "feedbackCount": 653,
+          "feedbackCount": 655,
           "avgFeedback": 4.57,
-          "positiveFeedbackCount": 595,
+          "positiveFeedbackCount": 596,
           "outcomes": {
-            "lost": 1385,
-            "won-hard": 4613,
-            "won-normal": 6650
+            "lost": 1392,
+            "won-hard": 4649,
+            "won-normal": 6715
           },
-          "totalPlayers": 12648
+          "totalPlayers": 12756
         },
         {
           "id": "l-thrakia",
@@ -1200,11 +1200,11 @@
           "avgFeedback": 4.47,
           "positiveFeedbackCount": 599,
           "outcomes": {
-            "lost": 2011,
-            "won-hard": 4184,
-            "won-normal": 5335
+            "lost": 2023,
+            "won-hard": 4221,
+            "won-normal": 5387
           },
-          "totalPlayers": 11530
+          "totalPlayers": 11631
         },
         {
           "id": "l-decadence",
@@ -1214,39 +1214,39 @@
           "avgFeedback": 4.45,
           "positiveFeedbackCount": 553,
           "outcomes": {
-            "lost": 1813,
-            "won-hard": 3989,
-            "won-normal": 5715
+            "lost": 1820,
+            "won-hard": 4024,
+            "won-normal": 5770
           },
-          "totalPlayers": 11517
+          "totalPlayers": 11614
         },
         {
           "id": "l-kippi",
           "name": "Kippi",
           "numberInExpedition": 18,
-          "feedbackCount": 740,
+          "feedbackCount": 741,
           "avgFeedback": 4.52,
           "positiveFeedbackCount": 670,
           "outcomes": {
-            "lost": 1659,
-            "won-hard": 3938,
-            "won-normal": 5456
+            "lost": 1674,
+            "won-hard": 3972,
+            "won-normal": 5501
           },
-          "totalPlayers": 11053
+          "totalPlayers": 11147
         },
         {
           "id": "l-wildfire",
           "name": "Wildfire",
           "numberInExpedition": 19,
-          "feedbackCount": 739,
+          "feedbackCount": 740,
           "avgFeedback": 4.07,
           "positiveFeedbackCount": 564,
           "outcomes": {
-            "lost": 3368,
-            "won-hard": 3588,
-            "won-normal": 4576
+            "lost": 3396,
+            "won-hard": 3621,
+            "won-normal": 4614
           },
-          "totalPlayers": 11532
+          "totalPlayers": 11631
         },
         {
           "id": "l-zanahary",
@@ -1256,11 +1256,11 @@
           "avgFeedback": 4.5,
           "positiveFeedbackCount": 604,
           "outcomes": {
-            "lost": 1828,
-            "won-hard": 3975,
-            "won-normal": 6189
+            "lost": 1837,
+            "won-hard": 4013,
+            "won-normal": 6255
           },
-          "totalPlayers": 11992
+          "totalPlayers": 12105
         },
         {
           "id": "l-salmo",
@@ -1270,39 +1270,39 @@
           "avgFeedback": 4.46,
           "positiveFeedbackCount": 518,
           "outcomes": {
-            "lost": 1036,
-            "won-hard": 3913,
-            "won-normal": 5360
+            "lost": 1044,
+            "won-hard": 3945,
+            "won-normal": 5405
           },
-          "totalPlayers": 10309
+          "totalPlayers": 10394
         },
         {
           "id": "l-romula",
           "name": "Romula",
           "numberInExpedition": 22,
-          "feedbackCount": 612,
+          "feedbackCount": 614,
           "avgFeedback": 4.58,
-          "positiveFeedbackCount": 569,
+          "positiveFeedbackCount": 571,
           "outcomes": {
-            "lost": 1057,
-            "won-hard": 3914,
-            "won-normal": 5972
+            "lost": 1070,
+            "won-hard": 3954,
+            "won-normal": 6038
           },
-          "totalPlayers": 10943
+          "totalPlayers": 11062
         },
         {
           "id": "l-valor",
           "name": "Valor",
           "numberInExpedition": 23,
-          "feedbackCount": 885,
+          "feedbackCount": 886,
           "avgFeedback": 4.36,
-          "positiveFeedbackCount": 741,
+          "positiveFeedbackCount": 742,
           "outcomes": {
-            "lost": 3108,
-            "won-hard": 4067,
-            "won-normal": 5602
+            "lost": 3140,
+            "won-hard": 4099,
+            "won-normal": 5644
           },
-          "totalPlayers": 12777
+          "totalPlayers": 12883
         },
         {
           "id": "l-spiral",
@@ -1312,53 +1312,53 @@
           "avgFeedback": 4.53,
           "positiveFeedbackCount": 622,
           "outcomes": {
-            "lost": 1400,
-            "won-hard": 3659,
-            "won-normal": 4999
+            "lost": 1408,
+            "won-hard": 3697,
+            "won-normal": 5045
           },
-          "totalPlayers": 10058
+          "totalPlayers": 10150
         },
         {
           "id": "l-heist",
           "name": "Heist",
           "numberInExpedition": 25,
-          "feedbackCount": 667,
+          "feedbackCount": 669,
           "avgFeedback": 4.32,
-          "positiveFeedbackCount": 568,
+          "positiveFeedbackCount": 570,
           "outcomes": {
-            "lost": 2253,
-            "won-hard": 3872,
-            "won-normal": 5567
+            "lost": 2270,
+            "won-hard": 3910,
+            "won-normal": 5627
           },
-          "totalPlayers": 11692
+          "totalPlayers": 11807
         },
         {
           "id": "l-gloria",
           "name": "Gloria",
           "numberInExpedition": 26,
-          "feedbackCount": 695,
+          "feedbackCount": 696,
           "avgFeedback": 4.35,
-          "positiveFeedbackCount": 586,
+          "positiveFeedbackCount": 587,
           "outcomes": {
-            "lost": 1895,
-            "won-hard": 3857,
-            "won-normal": 4881
+            "lost": 1906,
+            "won-hard": 3890,
+            "won-normal": 4922
           },
-          "totalPlayers": 10633
+          "totalPlayers": 10718
         },
         {
           "id": "l-korvu",
           "name": "Korvu",
           "numberInExpedition": 27,
-          "feedbackCount": 550,
+          "feedbackCount": 552,
           "avgFeedback": 4.49,
-          "positiveFeedbackCount": 488,
+          "positiveFeedbackCount": 490,
           "outcomes": {
-            "lost": 1004,
-            "won-hard": 4006,
-            "won-normal": 5556
+            "lost": 1009,
+            "won-hard": 4042,
+            "won-normal": 5605
           },
-          "totalPlayers": 10566
+          "totalPlayers": 10656
         },
         {
           "id": "l-orchid",
@@ -1368,39 +1368,39 @@
           "avgFeedback": 4.62,
           "positiveFeedbackCount": 517,
           "outcomes": {
-            "lost": 610,
-            "won-hard": 3622,
-            "won-normal": 4859
+            "lost": 615,
+            "won-hard": 3658,
+            "won-normal": 4901
           },
-          "totalPlayers": 9091
+          "totalPlayers": 9174
         },
         {
           "id": "l-jailbreak",
           "name": "Jailbreak",
           "numberInExpedition": 29,
-          "feedbackCount": 626,
-          "avgFeedback": 4.46,
-          "positiveFeedbackCount": 555,
+          "feedbackCount": 627,
+          "avgFeedback": 4.47,
+          "positiveFeedbackCount": 556,
           "outcomes": {
-            "lost": 1566,
-            "won-hard": 3592,
-            "won-normal": 4726
+            "lost": 1583,
+            "won-hard": 3629,
+            "won-normal": 4767
           },
-          "totalPlayers": 9884
+          "totalPlayers": 9979
         },
         {
           "id": "l-valhalla",
           "name": "Valhalla",
           "numberInExpedition": 30,
-          "feedbackCount": 748,
+          "feedbackCount": 749,
           "avgFeedback": 3.94,
           "positiveFeedbackCount": 540,
           "outcomes": {
-            "lost": 3803,
-            "won-hard": 3725,
-            "won-normal": 4908
+            "lost": 3823,
+            "won-hard": 3762,
+            "won-normal": 4954
           },
-          "totalPlayers": 12436
+          "totalPlayers": 12539
         },
         {
           "id": "l-guardia",
@@ -1410,11 +1410,11 @@
           "avgFeedback": 4.42,
           "positiveFeedbackCount": 490,
           "outcomes": {
-            "lost": 2429,
-            "won-hard": 3659,
-            "won-normal": 4267
+            "lost": 2440,
+            "won-hard": 3694,
+            "won-normal": 4299
           },
-          "totalPlayers": 10355
+          "totalPlayers": 10433
         },
         {
           "id": "l-underdog",
@@ -1424,11 +1424,11 @@
           "avgFeedback": 4.6,
           "positiveFeedbackCount": 571,
           "outcomes": {
-            "lost": 578,
-            "won-hard": 4030,
-            "won-normal": 5604
+            "lost": 585,
+            "won-hard": 4073,
+            "won-normal": 5670
           },
-          "totalPlayers": 10212
+          "totalPlayers": 10328
         },
         {
           "id": "l-supression",
@@ -1438,25 +1438,25 @@
           "avgFeedback": 4.56,
           "positiveFeedbackCount": 569,
           "outcomes": {
-            "lost": 926,
-            "won-hard": 3725,
-            "won-normal": 5102
+            "lost": 928,
+            "won-hard": 3761,
+            "won-normal": 5150
           },
-          "totalPlayers": 9753
+          "totalPlayers": 9839
         },
         {
           "id": "l-trinity",
           "name": "Trinity",
           "numberInExpedition": 34,
-          "feedbackCount": 561,
+          "feedbackCount": 563,
           "avgFeedback": 4.61,
-          "positiveFeedbackCount": 522,
+          "positiveFeedbackCount": 524,
           "outcomes": {
-            "lost": 882,
-            "won-hard": 3982,
-            "won-normal": 5627
+            "lost": 888,
+            "won-hard": 4026,
+            "won-normal": 5691
           },
-          "totalPlayers": 10491
+          "totalPlayers": 10605
         },
         {
           "id": "l-borrowed-time",
@@ -1466,81 +1466,81 @@
           "avgFeedback": 4.61,
           "positiveFeedbackCount": 595,
           "outcomes": {
-            "lost": 1218,
-            "won-hard": 3924,
-            "won-normal": 5408
+            "lost": 1230,
+            "won-hard": 3963,
+            "won-normal": 5463
           },
-          "totalPlayers": 10550
+          "totalPlayers": 10656
         },
         {
           "id": "l-ashstorm",
           "name": "Ashstorm",
           "numberInExpedition": 36,
-          "feedbackCount": 599,
+          "feedbackCount": 603,
           "avgFeedback": 4.54,
-          "positiveFeedbackCount": 544,
+          "positiveFeedbackCount": 548,
           "outcomes": {
-            "lost": 1195,
-            "won-hard": 3769,
-            "won-normal": 4832
+            "lost": 1205,
+            "won-hard": 3815,
+            "won-normal": 4879
           },
-          "totalPlayers": 9796
+          "totalPlayers": 9899
         },
         {
           "id": "l-anarchy",
           "name": "Anarchy",
           "numberInExpedition": 37,
-          "feedbackCount": 621,
+          "feedbackCount": 622,
           "avgFeedback": 4.65,
-          "positiveFeedbackCount": 579,
+          "positiveFeedbackCount": 580,
           "outcomes": {
-            "lost": 960,
-            "won-hard": 4022,
-            "won-normal": 5538
+            "lost": 963,
+            "won-hard": 4060,
+            "won-normal": 5596
           },
-          "totalPlayers": 10520
+          "totalPlayers": 10619
         },
         {
           "id": "l-obsidio",
           "name": "Obsidio",
           "numberInExpedition": 38,
-          "feedbackCount": 673,
+          "feedbackCount": 675,
           "avgFeedback": 4.34,
-          "positiveFeedbackCount": 567,
+          "positiveFeedbackCount": 569,
           "outcomes": {
-            "lost": 2562,
-            "won-hard": 3981,
-            "won-normal": 5124
+            "lost": 2577,
+            "won-hard": 4021,
+            "won-normal": 5174
           },
-          "totalPlayers": 11667
+          "totalPlayers": 11772
         },
         {
           "id": "l-landahoy",
           "name": "Land Ahoy",
           "numberInExpedition": 39,
-          "feedbackCount": 660,
+          "feedbackCount": 662,
           "avgFeedback": 4.56,
-          "positiveFeedbackCount": 589,
+          "positiveFeedbackCount": 591,
           "outcomes": {
-            "lost": 1124,
-            "won-hard": 3708,
-            "won-normal": 4575
+            "lost": 1134,
+            "won-hard": 3753,
+            "won-normal": 4619
           },
-          "totalPlayers": 9407
+          "totalPlayers": 9506
         },
         {
           "id": "l-foccacia",
           "name": "Focaccia",
           "numberInExpedition": 40,
-          "feedbackCount": 741,
+          "feedbackCount": 745,
           "avgFeedback": 3.66,
-          "positiveFeedbackCount": 468,
+          "positiveFeedbackCount": 470,
           "outcomes": {
-            "lost": 6700,
-            "won-hard": 3105,
-            "won-normal": 3120
+            "lost": 6765,
+            "won-hard": 3128,
+            "won-normal": 3141
           },
-          "totalPlayers": 12925
+          "totalPlayers": 13034
         }
       ]
     },
@@ -1552,71 +1552,71 @@
           "id": "l-dead-islands-arrival",
           "name": "Arrival",
           "numberInExpedition": 1,
-          "feedbackCount": 1944,
+          "feedbackCount": 1949,
           "avgFeedback": 4.1,
-          "positiveFeedbackCount": 1499,
+          "positiveFeedbackCount": 1502,
           "outcomes": {
-            "lost": 8258,
+            "lost": 8296,
             "won-hard": 146,
-            "won-normal": 25918
+            "won-normal": 26097
           },
-          "totalPlayers": 34322
+          "totalPlayers": 34539
         },
         {
           "id": "l-dead-islands-hammer-of-faith",
           "name": "Hammer of Faith",
           "numberInExpedition": 2,
-          "feedbackCount": 1270,
+          "feedbackCount": 1271,
           "avgFeedback": 4.43,
-          "positiveFeedbackCount": 1105,
+          "positiveFeedbackCount": 1106,
           "outcomes": {
-            "lost": 4022,
+            "lost": 4047,
             "won-hard": 121,
-            "won-normal": 21592
+            "won-normal": 21755
           },
-          "totalPlayers": 25735
+          "totalPlayers": 25923
         },
         {
           "id": "l-dead-islands-harvest",
           "name": "Harvest",
           "numberInExpedition": 3,
-          "feedbackCount": 1109,
-          "avgFeedback": 4.2,
-          "positiveFeedbackCount": 883,
+          "feedbackCount": 1114,
+          "avgFeedback": 4.19,
+          "positiveFeedbackCount": 884,
           "outcomes": {
-            "lost": 7065,
+            "lost": 7123,
             "won-hard": 88,
-            "won-normal": 15493
+            "won-normal": 15598
           },
-          "totalPlayers": 22646
+          "totalPlayers": 22809
         },
         {
           "id": "l-dead-islands-city-of-the-dead",
           "name": "City of the Dead",
           "numberInExpedition": 4,
-          "feedbackCount": 948,
+          "feedbackCount": 950,
           "avgFeedback": 3.84,
-          "positiveFeedbackCount": 643,
+          "positiveFeedbackCount": 644,
           "outcomes": {
-            "lost": 4771,
-            "won-hard": 82,
-            "won-normal": 12407
+            "lost": 4794,
+            "won-hard": 83,
+            "won-normal": 12492
           },
-          "totalPlayers": 17260
+          "totalPlayers": 17369
         },
         {
           "id": "l-dead-islands-heart-of-darkness",
           "name": "Heart of Darkness",
           "numberInExpedition": 5,
-          "feedbackCount": 910,
+          "feedbackCount": 914,
           "avgFeedback": 4.59,
-          "positiveFeedbackCount": 831,
+          "positiveFeedbackCount": 834,
           "outcomes": {
-            "lost": 2542,
+            "lost": 2555,
             "won-hard": 82,
-            "won-normal": 11365
+            "won-normal": 11444
           },
-          "totalPlayers": 13989
+          "totalPlayers": 14081
         }
       ]
     },
@@ -1628,15 +1628,15 @@
           "id": "l-small-world",
           "name": "Small World",
           "numberInExpedition": 1,
-          "feedbackCount": 852,
+          "feedbackCount": 854,
           "avgFeedback": 4.18,
-          "positiveFeedbackCount": 669,
+          "positiveFeedbackCount": 670,
           "outcomes": {
-            "lost": 5192,
-            "won-hard": 5849,
-            "won-normal": 7913
+            "lost": 5224,
+            "won-hard": 5877,
+            "won-normal": 7962
           },
-          "totalPlayers": 18954
+          "totalPlayers": 19063
         },
         {
           "id": "l-vassalage",
@@ -1646,25 +1646,25 @@
           "avgFeedback": 4.38,
           "positiveFeedbackCount": 567,
           "outcomes": {
-            "lost": 1755,
-            "won-hard": 5619,
-            "won-normal": 7874
+            "lost": 1760,
+            "won-hard": 5648,
+            "won-normal": 7917
           },
-          "totalPlayers": 15248
+          "totalPlayers": 15325
         },
         {
           "id": "l-life-and-death",
           "name": "Life and Death",
           "numberInExpedition": 3,
-          "feedbackCount": 613,
-          "avgFeedback": 4.49,
-          "positiveFeedbackCount": 539,
+          "feedbackCount": 614,
+          "avgFeedback": 4.5,
+          "positiveFeedbackCount": 540,
           "outcomes": {
-            "lost": 2395,
-            "won-hard": 5294,
-            "won-normal": 5972
+            "lost": 2398,
+            "won-hard": 5318,
+            "won-normal": 6004
           },
-          "totalPlayers": 13661
+          "totalPlayers": 13720
         },
         {
           "id": "l-ally",
@@ -1674,25 +1674,25 @@
           "avgFeedback": 3.95,
           "positiveFeedbackCount": 508,
           "outcomes": {
-            "lost": 5863,
-            "won-hard": 4876,
-            "won-normal": 5033
+            "lost": 5894,
+            "won-hard": 4895,
+            "won-normal": 5060
           },
-          "totalPlayers": 15772
+          "totalPlayers": 15849
         },
         {
           "id": "l-oasis",
           "name": "Oasis",
           "numberInExpedition": 5,
-          "feedbackCount": 559,
+          "feedbackCount": 560,
           "avgFeedback": 4.48,
-          "positiveFeedbackCount": 493,
+          "positiveFeedbackCount": 494,
           "outcomes": {
-            "lost": 1704,
-            "won-hard": 5201,
-            "won-normal": 6263
+            "lost": 1711,
+            "won-hard": 5228,
+            "won-normal": 6299
           },
-          "totalPlayers": 13168
+          "totalPlayers": 13238
         },
         {
           "id": "l-rawr",
@@ -1702,53 +1702,53 @@
           "avgFeedback": 4.38,
           "positiveFeedbackCount": 436,
           "outcomes": {
-            "lost": 1849,
-            "won-hard": 4911,
-            "won-normal": 5752
+            "lost": 1856,
+            "won-hard": 4944,
+            "won-normal": 5783
           },
-          "totalPlayers": 12512
+          "totalPlayers": 12583
         },
         {
           "id": "l-knights-before-christmas",
           "name": "Knights before Christmas",
           "numberInExpedition": 7,
-          "feedbackCount": 504,
-          "avgFeedback": 4.11,
-          "positiveFeedbackCount": 385,
+          "feedbackCount": 507,
+          "avgFeedback": 4.09,
+          "positiveFeedbackCount": 386,
           "outcomes": {
-            "lost": 3718,
-            "won-hard": 4206,
-            "won-normal": 3601
+            "lost": 3741,
+            "won-hard": 4223,
+            "won-normal": 3622
           },
-          "totalPlayers": 11525
+          "totalPlayers": 11586
         },
         {
           "id": "l-first-down",
           "name": "First Down",
           "numberInExpedition": 8,
-          "feedbackCount": 688,
+          "feedbackCount": 690,
           "avgFeedback": 4.03,
-          "positiveFeedbackCount": 496,
+          "positiveFeedbackCount": 498,
           "outcomes": {
-            "lost": 2268,
-            "won-hard": 5471,
-            "won-normal": 6958
+            "lost": 2272,
+            "won-hard": 5498,
+            "won-normal": 7009
           },
-          "totalPlayers": 14697
+          "totalPlayers": 14779
         },
         {
           "id": "l-desert-prowl",
           "name": "Desert Prowl",
           "numberInExpedition": 9,
-          "feedbackCount": 753,
-          "avgFeedback": 3.84,
-          "positiveFeedbackCount": 524,
+          "feedbackCount": 757,
+          "avgFeedback": 3.83,
+          "positiveFeedbackCount": 526,
           "outcomes": {
-            "lost": 4509,
-            "won-hard": 5212,
-            "won-normal": 5407
+            "lost": 4543,
+            "won-hard": 5233,
+            "won-normal": 5444
           },
-          "totalPlayers": 15128
+          "totalPlayers": 15220
         },
         {
           "id": "l-backstab",
@@ -1758,11 +1758,11 @@
           "avgFeedback": 4.26,
           "positiveFeedbackCount": 451,
           "outcomes": {
-            "lost": 3415,
-            "won-hard": 4794,
-            "won-normal": 5658
+            "lost": 3422,
+            "won-hard": 4822,
+            "won-normal": 5693
           },
-          "totalPlayers": 13867
+          "totalPlayers": 13937
         },
         {
           "id": "l-lazania",
@@ -1772,39 +1772,39 @@
           "avgFeedback": 4.32,
           "positiveFeedbackCount": 447,
           "outcomes": {
-            "lost": 2722,
-            "won-hard": 4835,
-            "won-normal": 6335
+            "lost": 2743,
+            "won-hard": 4861,
+            "won-normal": 6379
           },
-          "totalPlayers": 13892
+          "totalPlayers": 13983
         },
         {
           "id": "l-iron-butterfly",
           "name": "Iron Butterfly",
           "numberInExpedition": 12,
-          "feedbackCount": 491,
+          "feedbackCount": 493,
           "avgFeedback": 4.39,
-          "positiveFeedbackCount": 422,
+          "positiveFeedbackCount": 423,
           "outcomes": {
-            "lost": 1157,
-            "won-hard": 4613,
-            "won-normal": 4981
+            "lost": 1167,
+            "won-hard": 4637,
+            "won-normal": 5008
           },
-          "totalPlayers": 10751
+          "totalPlayers": 10812
         },
         {
           "id": "l-colonial-competition",
           "name": "Colonial Competition",
           "numberInExpedition": 13,
-          "feedbackCount": 1028,
+          "feedbackCount": 1029,
           "avgFeedback": 4.12,
-          "positiveFeedbackCount": 796,
+          "positiveFeedbackCount": 797,
           "outcomes": {
-            "lost": 9529,
-            "won-hard": 5483,
-            "won-normal": 8134
+            "lost": 9593,
+            "won-hard": 5527,
+            "won-normal": 8203
           },
-          "totalPlayers": 23146
+          "totalPlayers": 23323
         },
         {
           "id": "l-mines-conquest",
@@ -1814,11 +1814,11 @@
           "avgFeedback": 4.22,
           "positiveFeedbackCount": 407,
           "outcomes": {
-            "lost": 3352,
-            "won-hard": 4048,
-            "won-normal": 3936
+            "lost": 3370,
+            "won-hard": 4072,
+            "won-normal": 3964
           },
-          "totalPlayers": 11336
+          "totalPlayers": 11406
         },
         {
           "id": "l-knight-cove",
@@ -1828,11 +1828,11 @@
           "avgFeedback": 4.47,
           "positiveFeedbackCount": 488,
           "outcomes": {
-            "lost": 1711,
-            "won-hard": 4771,
-            "won-normal": 5836
+            "lost": 1722,
+            "won-hard": 4793,
+            "won-normal": 5868
           },
-          "totalPlayers": 12318
+          "totalPlayers": 12383
         },
         {
           "id": "l-builder-war",
@@ -1842,39 +1842,39 @@
           "avgFeedback": 4.32,
           "positiveFeedbackCount": 410,
           "outcomes": {
-            "lost": 1474,
-            "won-hard": 4722,
-            "won-normal": 5292
+            "lost": 1480,
+            "won-hard": 4747,
+            "won-normal": 5325
           },
-          "totalPlayers": 11488
+          "totalPlayers": 11552
         },
         {
           "id": "l-crowded",
           "name": "Crowded",
           "numberInExpedition": 17,
-          "feedbackCount": 433,
+          "feedbackCount": 434,
           "avgFeedback": 4.33,
-          "positiveFeedbackCount": 364,
+          "positiveFeedbackCount": 365,
           "outcomes": {
-            "lost": 2414,
-            "won-hard": 4335,
-            "won-normal": 3805
+            "lost": 2428,
+            "won-hard": 4355,
+            "won-normal": 3823
           },
-          "totalPlayers": 10554
+          "totalPlayers": 10606
         },
         {
           "id": "l-gravesor",
           "name": "Gravesor",
           "numberInExpedition": 18,
-          "feedbackCount": 592,
+          "feedbackCount": 593,
           "avgFeedback": 4.53,
-          "positiveFeedbackCount": 525,
+          "positiveFeedbackCount": 526,
           "outcomes": {
-            "lost": 1064,
-            "won-hard": 5405,
-            "won-normal": 6658
+            "lost": 1065,
+            "won-hard": 5432,
+            "won-normal": 6698
           },
-          "totalPlayers": 13127
+          "totalPlayers": 13195
         },
         {
           "id": "l-death-play",
@@ -1884,39 +1884,39 @@
           "avgFeedback": 4.11,
           "positiveFeedbackCount": 409,
           "outcomes": {
-            "lost": 1646,
-            "won-hard": 4937,
-            "won-normal": 4894
+            "lost": 1654,
+            "won-hard": 4959,
+            "won-normal": 4924
           },
-          "totalPlayers": 11477
+          "totalPlayers": 11537
         },
         {
           "id": "l-ruined-kingdom",
           "name": "Ruined Kingdom",
           "numberInExpedition": 20,
-          "feedbackCount": 527,
+          "feedbackCount": 528,
           "avgFeedback": 4.55,
-          "positiveFeedbackCount": 479,
+          "positiveFeedbackCount": 480,
           "outcomes": {
-            "lost": 985,
-            "won-hard": 4929,
-            "won-normal": 5449
+            "lost": 987,
+            "won-hard": 4960,
+            "won-normal": 5481
           },
-          "totalPlayers": 11363
+          "totalPlayers": 11428
         },
         {
           "id": "l-pondfair",
           "name": "Pondfair",
           "numberInExpedition": 21,
-          "feedbackCount": 562,
-          "avgFeedback": 4.47,
-          "positiveFeedbackCount": 492,
+          "feedbackCount": 565,
+          "avgFeedback": 4.48,
+          "positiveFeedbackCount": 495,
           "outcomes": {
-            "lost": 928,
-            "won-hard": 5382,
-            "won-normal": 6075
+            "lost": 938,
+            "won-hard": 5411,
+            "won-normal": 6110
           },
-          "totalPlayers": 12385
+          "totalPlayers": 12459
         },
         {
           "id": "l-insomnia",
@@ -1926,25 +1926,25 @@
           "avgFeedback": 4.25,
           "positiveFeedbackCount": 435,
           "outcomes": {
-            "lost": 3663,
-            "won-hard": 4423,
-            "won-normal": 4239
+            "lost": 3684,
+            "won-hard": 4448,
+            "won-normal": 4273
           },
-          "totalPlayers": 12325
+          "totalPlayers": 12405
         },
         {
           "id": "l-heroic-blunder",
           "name": "Heroic Blunder",
           "numberInExpedition": 23,
-          "feedbackCount": 647,
+          "feedbackCount": 648,
           "avgFeedback": 3.94,
-          "positiveFeedbackCount": 456,
+          "positiveFeedbackCount": 457,
           "outcomes": {
-            "lost": 5702,
-            "won-hard": 4170,
-            "won-normal": 4474
+            "lost": 5738,
+            "won-hard": 4194,
+            "won-normal": 4502
           },
-          "totalPlayers": 14346
+          "totalPlayers": 14434
         },
         {
           "id": "l-art-of-war",
@@ -1954,67 +1954,67 @@
           "avgFeedback": 4.2,
           "positiveFeedbackCount": 320,
           "outcomes": {
-            "lost": 1546,
-            "won-hard": 4205,
-            "won-normal": 3897
+            "lost": 1556,
+            "won-hard": 4220,
+            "won-normal": 3922
           },
-          "totalPlayers": 9648
+          "totalPlayers": 9698
         },
         {
           "id": "l-waiting-for-help",
           "name": "Waiting for help",
           "numberInExpedition": 25,
-          "feedbackCount": 521,
+          "feedbackCount": 522,
           "avgFeedback": 3.85,
-          "positiveFeedbackCount": 356,
+          "positiveFeedbackCount": 357,
           "outcomes": {
-            "lost": 3089,
-            "won-hard": 3505,
-            "won-normal": 2794
+            "lost": 3104,
+            "won-hard": 3524,
+            "won-normal": 2810
           },
-          "totalPlayers": 9388
+          "totalPlayers": 9438
         },
         {
           "id": "l-big-nations",
           "name": "Big Nations",
           "numberInExpedition": 26,
-          "feedbackCount": 490,
+          "feedbackCount": 493,
           "avgFeedback": 4.53,
-          "positiveFeedbackCount": 436,
+          "positiveFeedbackCount": 439,
           "outcomes": {
-            "lost": 1435,
-            "won-hard": 4814,
-            "won-normal": 5137
+            "lost": 1442,
+            "won-hard": 4834,
+            "won-normal": 5177
           },
-          "totalPlayers": 11386
+          "totalPlayers": 11453
         },
         {
           "id": "l-bandicoot",
           "name": "Bandicoot",
           "numberInExpedition": 27,
-          "feedbackCount": 601,
+          "feedbackCount": 602,
           "avgFeedback": 4.03,
           "positiveFeedbackCount": 421,
           "outcomes": {
-            "lost": 942,
-            "won-hard": 5352,
-            "won-normal": 7257
+            "lost": 949,
+            "won-hard": 5384,
+            "won-normal": 7310
           },
-          "totalPlayers": 13551
+          "totalPlayers": 13643
         },
         {
           "id": "l-redeemer",
           "name": "Redeemer of Souls",
           "numberInExpedition": 28,
-          "feedbackCount": 474,
+          "feedbackCount": 475,
           "avgFeedback": 4.33,
-          "positiveFeedbackCount": 397,
+          "positiveFeedbackCount": 398,
           "outcomes": {
-            "lost": 2639,
-            "won-hard": 4411,
-            "won-normal": 4024
+            "lost": 2651,
+            "won-hard": 4437,
+            "won-normal": 4050
           },
-          "totalPlayers": 11074
+          "totalPlayers": 11138
         },
         {
           "id": "l-jericho",
@@ -2024,53 +2024,53 @@
           "avgFeedback": 4.18,
           "positiveFeedbackCount": 390,
           "outcomes": {
-            "lost": 1597,
-            "won-hard": 4698,
-            "won-normal": 4237
+            "lost": 1604,
+            "won-hard": 4715,
+            "won-normal": 4265
           },
-          "totalPlayers": 10532
+          "totalPlayers": 10584
         },
         {
           "id": "l-envelopment",
           "name": "Envelopment",
           "numberInExpedition": 30,
-          "feedbackCount": 531,
+          "feedbackCount": 532,
           "avgFeedback": 4.44,
-          "positiveFeedbackCount": 465,
+          "positiveFeedbackCount": 466,
           "outcomes": {
-            "lost": 980,
-            "won-hard": 5194,
-            "won-normal": 5892
+            "lost": 991,
+            "won-hard": 5220,
+            "won-normal": 5929
           },
-          "totalPlayers": 12066
+          "totalPlayers": 12140
         },
         {
           "id": "l-native-resolution",
           "name": "Native Resolution",
           "numberInExpedition": 31,
-          "feedbackCount": 621,
+          "feedbackCount": 622,
           "avgFeedback": 3.99,
-          "positiveFeedbackCount": 457,
+          "positiveFeedbackCount": 458,
           "outcomes": {
-            "lost": 3328,
-            "won-hard": 4114,
-            "won-normal": 4368
+            "lost": 3343,
+            "won-hard": 4139,
+            "won-normal": 4404
           },
-          "totalPlayers": 11810
+          "totalPlayers": 11886
         },
         {
           "id": "l-gray-horizons",
           "name": "Gray Horizons",
           "numberInExpedition": 32,
-          "feedbackCount": 510,
+          "feedbackCount": 512,
           "avgFeedback": 4.44,
-          "positiveFeedbackCount": 435,
+          "positiveFeedbackCount": 437,
           "outcomes": {
-            "lost": 1225,
-            "won-hard": 4973,
-            "won-normal": 5322
+            "lost": 1233,
+            "won-hard": 5002,
+            "won-normal": 5363
           },
-          "totalPlayers": 11520
+          "totalPlayers": 11598
         },
         {
           "id": "l-key",
@@ -2080,53 +2080,53 @@
           "avgFeedback": 4.28,
           "positiveFeedbackCount": 379,
           "outcomes": {
-            "lost": 2017,
-            "won-hard": 4565,
-            "won-normal": 5096
+            "lost": 2025,
+            "won-hard": 4595,
+            "won-normal": 5131
           },
-          "totalPlayers": 11678
+          "totalPlayers": 11751
         },
         {
           "id": "l-fortsigil",
           "name": "Fort Sigil",
           "numberInExpedition": 34,
-          "feedbackCount": 605,
+          "feedbackCount": 607,
           "avgFeedback": 4.16,
-          "positiveFeedbackCount": 473,
+          "positiveFeedbackCount": 474,
           "outcomes": {
-            "lost": 2331,
-            "won-hard": 5260,
-            "won-normal": 5731
+            "lost": 2348,
+            "won-hard": 5288,
+            "won-normal": 5770
           },
-          "totalPlayers": 13322
+          "totalPlayers": 13406
         },
         {
           "id": "l-knight-stalemate",
           "name": "Knight Stalemate",
           "numberInExpedition": 35,
-          "feedbackCount": 632,
+          "feedbackCount": 633,
           "avgFeedback": 4.37,
-          "positiveFeedbackCount": 534,
+          "positiveFeedbackCount": 535,
           "outcomes": {
-            "lost": 3264,
-            "won-hard": 4658,
-            "won-normal": 5774
+            "lost": 3278,
+            "won-hard": 4684,
+            "won-normal": 5816
           },
-          "totalPlayers": 13696
+          "totalPlayers": 13778
         },
         {
           "id": "l-dream-big",
           "name": "Tmczar's urban area",
           "numberInExpedition": 36,
-          "feedbackCount": 504,
+          "feedbackCount": 506,
           "avgFeedback": 4.44,
-          "positiveFeedbackCount": 442,
+          "positiveFeedbackCount": 444,
           "outcomes": {
-            "lost": 1641,
-            "won-hard": 4684,
-            "won-normal": 4841
+            "lost": 1642,
+            "won-hard": 4709,
+            "won-normal": 4881
           },
-          "totalPlayers": 11166
+          "totalPlayers": 11232
         },
         {
           "id": "l-before-the-bad",
@@ -2136,11 +2136,11 @@
           "avgFeedback": 4.47,
           "positiveFeedbackCount": 431,
           "outcomes": {
-            "lost": 1318,
-            "won-hard": 4684,
-            "won-normal": 4669
+            "lost": 1326,
+            "won-hard": 4706,
+            "won-normal": 4703
           },
-          "totalPlayers": 10671
+          "totalPlayers": 10735
         },
         {
           "id": "l-king-under-the-mountain",
@@ -2150,25 +2150,25 @@
           "avgFeedback": 3.6,
           "positiveFeedbackCount": 324,
           "outcomes": {
-            "lost": 3458,
-            "won-hard": 3904,
-            "won-normal": 3180
+            "lost": 3499,
+            "won-hard": 3915,
+            "won-normal": 3196
           },
-          "totalPlayers": 10542
+          "totalPlayers": 10610
         },
         {
           "id": "l-invasion",
           "name": "Invasion",
           "numberInExpedition": 39,
-          "feedbackCount": 627,
+          "feedbackCount": 628,
           "avgFeedback": 4.04,
-          "positiveFeedbackCount": 468,
+          "positiveFeedbackCount": 469,
           "outcomes": {
-            "lost": 4913,
-            "won-hard": 4374,
-            "won-normal": 4110
+            "lost": 4944,
+            "won-hard": 4398,
+            "won-normal": 4136
           },
-          "totalPlayers": 13397
+          "totalPlayers": 13478
         },
         {
           "id": "l-airstrip-1",
@@ -2178,11 +2178,11 @@
           "avgFeedback": 4.52,
           "positiveFeedbackCount": 430,
           "outcomes": {
-            "lost": 1149,
-            "won-hard": 4503,
-            "won-normal": 4460
+            "lost": 1155,
+            "won-hard": 4522,
+            "won-normal": 4493
           },
-          "totalPlayers": 10112
+          "totalPlayers": 10170
         },
         {
           "id": "l-equal-chances",
@@ -2192,11 +2192,11 @@
           "avgFeedback": 4.61,
           "positiveFeedbackCount": 343,
           "outcomes": {
-            "lost": 578,
-            "won-hard": 3511,
-            "won-normal": 2763
+            "lost": 580,
+            "won-hard": 3531,
+            "won-normal": 2785
           },
-          "totalPlayers": 6852
+          "totalPlayers": 6896
         },
         {
           "id": "l-colony-trouble",
@@ -2206,11 +2206,11 @@
           "avgFeedback": 4.27,
           "positiveFeedbackCount": 370,
           "outcomes": {
-            "lost": 1570,
-            "won-hard": 4047,
-            "won-normal": 3430
+            "lost": 1582,
+            "won-hard": 4070,
+            "won-normal": 3457
           },
-          "totalPlayers": 9047
+          "totalPlayers": 9109
         },
         {
           "id": "l-government-change",
@@ -2220,11 +2220,11 @@
           "avgFeedback": 4.47,
           "positiveFeedbackCount": 416,
           "outcomes": {
-            "lost": 828,
-            "won-hard": 4609,
-            "won-normal": 5121
+            "lost": 831,
+            "won-hard": 4629,
+            "won-normal": 5157
           },
-          "totalPlayers": 10558
+          "totalPlayers": 10617
         },
         {
           "id": "l-spider",
@@ -2234,39 +2234,39 @@
           "avgFeedback": 4.56,
           "positiveFeedbackCount": 496,
           "outcomes": {
-            "lost": 1177,
-            "won-hard": 4954,
-            "won-normal": 5057
+            "lost": 1183,
+            "won-hard": 4974,
+            "won-normal": 5094
           },
-          "totalPlayers": 11188
+          "totalPlayers": 11251
         },
         {
           "id": "l-grinch",
           "name": "Grinch",
           "numberInExpedition": 45,
-          "feedbackCount": 502,
+          "feedbackCount": 503,
           "avgFeedback": 4.47,
-          "positiveFeedbackCount": 440,
+          "positiveFeedbackCount": 441,
           "outcomes": {
-            "lost": 958,
-            "won-hard": 4802,
-            "won-normal": 5074
+            "lost": 963,
+            "won-hard": 4835,
+            "won-normal": 5112
           },
-          "totalPlayers": 10834
+          "totalPlayers": 10910
         },
         {
           "id": "l-surrounded",
           "name": "Surrounded",
           "numberInExpedition": 46,
-          "feedbackCount": 584,
-          "avgFeedback": 3.9,
+          "feedbackCount": 586,
+          "avgFeedback": 3.89,
           "positiveFeedbackCount": 407,
           "outcomes": {
-            "lost": 3982,
-            "won-hard": 4151,
-            "won-normal": 3703
+            "lost": 4011,
+            "won-hard": 4167,
+            "won-normal": 3729
           },
-          "totalPlayers": 11836
+          "totalPlayers": 11907
         },
         {
           "id": "l-invader",
@@ -2276,81 +2276,81 @@
           "avgFeedback": 4.54,
           "positiveFeedbackCount": 398,
           "outcomes": {
-            "lost": 1484,
-            "won-hard": 4465,
-            "won-normal": 4577
+            "lost": 1494,
+            "won-hard": 4490,
+            "won-normal": 4608
           },
-          "totalPlayers": 10526
+          "totalPlayers": 10592
         },
         {
           "id": "l-uprising3",
           "name": "Uprising",
           "numberInExpedition": 48,
-          "feedbackCount": 561,
+          "feedbackCount": 563,
           "avgFeedback": 3.58,
           "positiveFeedbackCount": 343,
           "outcomes": {
-            "lost": 6882,
-            "won-hard": 3440,
-            "won-normal": 2613
+            "lost": 6927,
+            "won-hard": 3465,
+            "won-normal": 2638
           },
-          "totalPlayers": 12935
+          "totalPlayers": 13030
         },
         {
           "id": "l-siege-wall",
           "name": "Siege Wall",
           "numberInExpedition": 49,
-          "feedbackCount": 479,
+          "feedbackCount": 481,
           "avgFeedback": 4.26,
-          "positiveFeedbackCount": 394,
+          "positiveFeedbackCount": 396,
           "outcomes": {
-            "lost": 3944,
-            "won-hard": 3858,
-            "won-normal": 3899
+            "lost": 3967,
+            "won-hard": 3873,
+            "won-normal": 3926
           },
-          "totalPlayers": 11701
+          "totalPlayers": 11766
         },
         {
           "id": "l-from-all-sides",
           "name": "From All Sides",
           "numberInExpedition": 50,
-          "feedbackCount": 507,
+          "feedbackCount": 508,
           "avgFeedback": 4.39,
-          "positiveFeedbackCount": 438,
+          "positiveFeedbackCount": 439,
           "outcomes": {
-            "lost": 2451,
-            "won-hard": 3503,
-            "won-normal": 4470
+            "lost": 2469,
+            "won-hard": 3530,
+            "won-normal": 4518
           },
-          "totalPlayers": 10424
+          "totalPlayers": 10517
         },
         {
           "id": "l-mitsumata",
           "name": "Mitsumata",
           "numberInExpedition": 51,
-          "feedbackCount": 616,
-          "avgFeedback": 4.41,
-          "positiveFeedbackCount": 535,
+          "feedbackCount": 619,
+          "avgFeedback": 4.4,
+          "positiveFeedbackCount": 536,
           "outcomes": {
-            "lost": 1773,
-            "won-hard": 5022,
-            "won-normal": 6135
+            "lost": 1786,
+            "won-hard": 5055,
+            "won-normal": 6176
           },
-          "totalPlayers": 12930
+          "totalPlayers": 13017
         },
         {
           "id": "l-assasins",
           "name": "Assasins",
           "numberInExpedition": 52,
-          "feedbackCount": 510,
+          "feedbackCount": 511,
           "avgFeedback": 3.92,
-          "positiveFeedbackCount": 365,
+          "positiveFeedbackCount": 366,
           "outcomes": {
-            "lost": 5561,
-            "won-hard": 3374,
-            "won-normal": 3230
+            "lost": 5590,
+            "won-hard": 3388,
+            "won-normal": 3254
           },
-          "totalPlayers": 12165
+          "totalPlayers": 12232
         },
         {
           "id": "l-locked-in",
@@ -2360,81 +2360,81 @@
           "avgFeedback": 4.34,
           "positiveFeedbackCount": 513,
           "outcomes": {
-            "lost": 2287,
-            "won-hard": 4985,
-            "won-normal": 5363
+            "lost": 2299,
+            "won-hard": 5007,
+            "won-normal": 5396
           },
-          "totalPlayers": 12635
+          "totalPlayers": 12702
         },
         {
           "id": "l-norman-conquest",
           "name": "Norman Conquest",
           "numberInExpedition": 54,
-          "feedbackCount": 643,
+          "feedbackCount": 647,
           "avgFeedback": 4.47,
-          "positiveFeedbackCount": 558,
+          "positiveFeedbackCount": 560,
           "outcomes": {
-            "lost": 4135,
-            "won-hard": 4663,
-            "won-normal": 5083
+            "lost": 4159,
+            "won-hard": 4690,
+            "won-normal": 5129
           },
-          "totalPlayers": 13881
+          "totalPlayers": 13978
         },
         {
           "id": "l-gold-swamp",
           "name": "Gold Swamp",
           "numberInExpedition": 55,
-          "feedbackCount": 396,
+          "feedbackCount": 397,
           "avgFeedback": 4.51,
-          "positiveFeedbackCount": 357,
+          "positiveFeedbackCount": 358,
           "outcomes": {
-            "lost": 835,
-            "won-hard": 3883,
-            "won-normal": 3529
+            "lost": 839,
+            "won-hard": 3898,
+            "won-normal": 3555
           },
-          "totalPlayers": 8247
+          "totalPlayers": 8292
         },
         {
           "id": "l-chinese-checkers",
           "name": "Chinese Checkers",
           "numberInExpedition": 56,
-          "feedbackCount": 703,
-          "avgFeedback": 4.42,
-          "positiveFeedbackCount": 604,
+          "feedbackCount": 705,
+          "avgFeedback": 4.41,
+          "positiveFeedbackCount": 605,
           "outcomes": {
-            "lost": 2285,
-            "won-hard": 4769,
-            "won-normal": 5909
+            "lost": 2291,
+            "won-hard": 4807,
+            "won-normal": 5963
           },
-          "totalPlayers": 12963
+          "totalPlayers": 13061
         },
         {
           "id": "l-theory-of-colors",
           "name": "Theory of Colors",
           "numberInExpedition": 57,
-          "feedbackCount": 700,
+          "feedbackCount": 702,
           "avgFeedback": 4.11,
-          "positiveFeedbackCount": 536,
+          "positiveFeedbackCount": 537,
           "outcomes": {
-            "lost": 2942,
-            "won-hard": 4150,
-            "won-normal": 4709
+            "lost": 2959,
+            "won-hard": 4170,
+            "won-normal": 4742
           },
-          "totalPlayers": 11801
+          "totalPlayers": 11871
         },
         {
           "id": "l-swamp-camp",
           "name": "Swamp Camp",
           "numberInExpedition": 58,
-          "feedbackCount": 527,
+          "feedbackCount": 530,
           "avgFeedback": 4.42,
-          "positiveFeedbackCount": 453,
+          "positiveFeedbackCount": 456,
           "outcomes": {
-            "lost": 2234,
-            "won-hard": 4208,
-            "won-normal": 4415
+            "lost": 2242,
+            "won-hard": 4228,
+            "won-normal": 4454
           },
-          "totalPlayers": 10857
+          "totalPlayers": 10924
         },
         {
           "id": "l-last-hope",
@@ -2444,53 +2444,53 @@
           "avgFeedback": 4.48,
           "positiveFeedbackCount": 309,
           "outcomes": {
-            "lost": 1924,
-            "won-hard": 3471,
-            "won-normal": 3096
+            "lost": 1943,
+            "won-hard": 3497,
+            "won-normal": 3120
           },
-          "totalPlayers": 8491
+          "totalPlayers": 8560
         },
         {
           "id": "l-farmers-army",
           "name": "Farmers Army",
           "numberInExpedition": 60,
-          "feedbackCount": 408,
+          "feedbackCount": 411,
           "avgFeedback": 3.79,
-          "positiveFeedbackCount": 277,
+          "positiveFeedbackCount": 279,
           "outcomes": {
-            "lost": 3261,
-            "won-hard": 2987,
-            "won-normal": 2305
+            "lost": 3295,
+            "won-hard": 3003,
+            "won-normal": 2324
           },
-          "totalPlayers": 8553
+          "totalPlayers": 8622
         },
         {
           "id": "l-hex",
           "name": "Hex",
           "numberInExpedition": 61,
-          "feedbackCount": 498,
+          "feedbackCount": 500,
           "avgFeedback": 4.55,
-          "positiveFeedbackCount": 459,
+          "positiveFeedbackCount": 461,
           "outcomes": {
-            "lost": 909,
-            "won-hard": 4262,
-            "won-normal": 4940
+            "lost": 913,
+            "won-hard": 4284,
+            "won-normal": 4975
           },
-          "totalPlayers": 10111
+          "totalPlayers": 10172
         },
         {
           "id": "l-okinawa",
           "name": "Okinawa",
           "numberInExpedition": 62,
-          "feedbackCount": 515,
-          "avgFeedback": 4.31,
-          "positiveFeedbackCount": 427,
+          "feedbackCount": 518,
+          "avgFeedback": 4.32,
+          "positiveFeedbackCount": 430,
           "outcomes": {
-            "lost": 3040,
-            "won-hard": 4478,
-            "won-normal": 3933
+            "lost": 3056,
+            "won-hard": 4504,
+            "won-normal": 3959
           },
-          "totalPlayers": 11451
+          "totalPlayers": 11519
         },
         {
           "id": "l-hexed-forest",
@@ -2500,25 +2500,25 @@
           "avgFeedback": 4.34,
           "positiveFeedbackCount": 451,
           "outcomes": {
-            "lost": 2136,
-            "won-hard": 3593,
-            "won-normal": 3297
+            "lost": 2150,
+            "won-hard": 3607,
+            "won-normal": 3326
           },
-          "totalPlayers": 9026
+          "totalPlayers": 9083
         },
         {
           "id": "l-imbalance",
           "name": "Imbalance",
           "numberInExpedition": 64,
-          "feedbackCount": 423,
+          "feedbackCount": 424,
           "avgFeedback": 4.3,
-          "positiveFeedbackCount": 350,
+          "positiveFeedbackCount": 351,
           "outcomes": {
-            "lost": 3046,
-            "won-hard": 3369,
-            "won-normal": 2978
+            "lost": 3058,
+            "won-hard": 3389,
+            "won-normal": 3001
           },
-          "totalPlayers": 9393
+          "totalPlayers": 9448
         },
         {
           "id": "l-savage-woods",
@@ -2528,11 +2528,11 @@
           "avgFeedback": 4.53,
           "positiveFeedbackCount": 424,
           "outcomes": {
-            "lost": 1573,
-            "won-hard": 4216,
-            "won-normal": 4136
+            "lost": 1585,
+            "won-hard": 4236,
+            "won-normal": 4172
           },
-          "totalPlayers": 9925
+          "totalPlayers": 9993
         },
         {
           "id": "l-cashflow",
@@ -2542,11 +2542,11 @@
           "avgFeedback": 4.18,
           "positiveFeedbackCount": 313,
           "outcomes": {
-            "lost": 1423,
-            "won-hard": 3315,
-            "won-normal": 2749
+            "lost": 1437,
+            "won-hard": 3334,
+            "won-normal": 2766
           },
-          "totalPlayers": 7487
+          "totalPlayers": 7537
         },
         {
           "id": "l-guerilla",
@@ -2556,39 +2556,39 @@
           "avgFeedback": 4.47,
           "positiveFeedbackCount": 375,
           "outcomes": {
-            "lost": 1099,
-            "won-hard": 4144,
-            "won-normal": 4118
+            "lost": 1101,
+            "won-hard": 4167,
+            "won-normal": 4154
           },
-          "totalPlayers": 9361
+          "totalPlayers": 9422
         },
         {
           "id": "l-inside-a-house",
           "name": "Inside a House",
           "numberInExpedition": 68,
-          "feedbackCount": 486,
+          "feedbackCount": 488,
           "avgFeedback": 4.32,
-          "positiveFeedbackCount": 404,
+          "positiveFeedbackCount": 405,
           "outcomes": {
-            "lost": 1449,
-            "won-hard": 4311,
-            "won-normal": 4421
+            "lost": 1452,
+            "won-hard": 4326,
+            "won-normal": 4452
           },
-          "totalPlayers": 10181
+          "totalPlayers": 10230
         },
         {
           "id": "l-moldova-1829",
           "name": "Moldova 1829",
           "numberInExpedition": 69,
-          "feedbackCount": 505,
-          "avgFeedback": 4.37,
+          "feedbackCount": 506,
+          "avgFeedback": 4.36,
           "positiveFeedbackCount": 424,
           "outcomes": {
-            "lost": 2836,
-            "won-hard": 3984,
-            "won-normal": 3689
+            "lost": 2855,
+            "won-hard": 4003,
+            "won-normal": 3719
           },
-          "totalPlayers": 10509
+          "totalPlayers": 10577
         },
         {
           "id": "l-hispanola",
@@ -2598,249 +2598,249 @@
           "avgFeedback": 4.44,
           "positiveFeedbackCount": 360,
           "outcomes": {
-            "lost": 1221,
-            "won-hard": 4218,
-            "won-normal": 4019
+            "lost": 1236,
+            "won-hard": 4238,
+            "won-normal": 4043
           },
-          "totalPlayers": 9458
+          "totalPlayers": 9517
         },
         {
           "id": "l-cursed-city",
           "name": "Escape From Cursed City",
           "numberInExpedition": 71,
-          "feedbackCount": 540,
+          "feedbackCount": 543,
           "avgFeedback": 4.47,
-          "positiveFeedbackCount": 464,
+          "positiveFeedbackCount": 466,
           "outcomes": {
-            "lost": 1674,
-            "won-hard": 4233,
-            "won-normal": 4156
+            "lost": 1680,
+            "won-hard": 4255,
+            "won-normal": 4198
           },
-          "totalPlayers": 10063
+          "totalPlayers": 10133
         },
         {
           "id": "l-china-1937",
           "name": "China 1937",
           "numberInExpedition": 72,
-          "feedbackCount": 547,
+          "feedbackCount": 554,
           "avgFeedback": 4.19,
-          "positiveFeedbackCount": 436,
+          "positiveFeedbackCount": 442,
           "outcomes": {
-            "lost": 3759,
-            "won-hard": 2996,
-            "won-normal": 2410
+            "lost": 3789,
+            "won-hard": 3012,
+            "won-normal": 2433
           },
-          "totalPlayers": 9165
+          "totalPlayers": 9234
         },
         {
           "id": "l-d-day",
           "name": "D-Day",
           "numberInExpedition": 73,
-          "feedbackCount": 461,
+          "feedbackCount": 463,
           "avgFeedback": 4.1,
-          "positiveFeedbackCount": 348,
+          "positiveFeedbackCount": 349,
           "outcomes": {
-            "lost": 3276,
-            "won-hard": 3943,
-            "won-normal": 3004
+            "lost": 3300,
+            "won-hard": 3966,
+            "won-normal": 3023
           },
-          "totalPlayers": 10223
+          "totalPlayers": 10289
         },
         {
           "id": "l-happy-present",
           "name": "Happy Present",
           "numberInExpedition": 74,
-          "feedbackCount": 409,
+          "feedbackCount": 412,
           "avgFeedback": 4.24,
-          "positiveFeedbackCount": 333,
+          "positiveFeedbackCount": 336,
           "outcomes": {
-            "lost": 1547,
-            "won-hard": 3681,
-            "won-normal": 3417
+            "lost": 1556,
+            "won-hard": 3698,
+            "won-normal": 3447
           },
-          "totalPlayers": 8645
+          "totalPlayers": 8701
         },
         {
           "id": "l-rotting-cake",
           "name": "Rotting Cake",
           "numberInExpedition": 75,
-          "feedbackCount": 405,
+          "feedbackCount": 408,
           "avgFeedback": 4.41,
-          "positiveFeedbackCount": 355,
+          "positiveFeedbackCount": 357,
           "outcomes": {
-            "lost": 1700,
-            "won-hard": 3677,
-            "won-normal": 3359
+            "lost": 1722,
+            "won-hard": 3694,
+            "won-normal": 3375
           },
-          "totalPlayers": 8736
+          "totalPlayers": 8791
         },
         {
           "id": "l-conquistador",
           "name": "Conquistador",
           "numberInExpedition": 76,
-          "feedbackCount": 462,
+          "feedbackCount": 465,
           "avgFeedback": 4.51,
-          "positiveFeedbackCount": 401,
+          "positiveFeedbackCount": 403,
           "outcomes": {
-            "lost": 552,
-            "won-hard": 4381,
-            "won-normal": 4460
+            "lost": 557,
+            "won-hard": 4404,
+            "won-normal": 4498
           },
-          "totalPlayers": 9393
+          "totalPlayers": 9459
         },
         {
           "id": "l-spider-2",
           "name": "Spider",
           "numberInExpedition": 77,
-          "feedbackCount": 438,
+          "feedbackCount": 439,
           "avgFeedback": 4.4,
-          "positiveFeedbackCount": 378,
+          "positiveFeedbackCount": 379,
           "outcomes": {
-            "lost": 900,
-            "won-hard": 4127,
-            "won-normal": 4055
+            "lost": 903,
+            "won-hard": 4152,
+            "won-normal": 4088
           },
-          "totalPlayers": 9082
+          "totalPlayers": 9143
         },
         {
           "id": "l-thailand",
           "name": "Thailand",
           "numberInExpedition": 78,
-          "feedbackCount": 444,
-          "avgFeedback": 4.47,
-          "positiveFeedbackCount": 392,
+          "feedbackCount": 446,
+          "avgFeedback": 4.48,
+          "positiveFeedbackCount": 394,
           "outcomes": {
-            "lost": 839,
-            "won-hard": 4041,
-            "won-normal": 3855
+            "lost": 845,
+            "won-hard": 4068,
+            "won-normal": 3892
           },
-          "totalPlayers": 8735
+          "totalPlayers": 8805
         },
         {
           "id": "l-nitro",
           "name": "Nitroglycerin",
           "numberInExpedition": 79,
-          "feedbackCount": 381,
+          "feedbackCount": 383,
           "avgFeedback": 4.37,
-          "positiveFeedbackCount": 316,
+          "positiveFeedbackCount": 318,
           "outcomes": {
-            "lost": 432,
-            "won-hard": 3891,
-            "won-normal": 3526
+            "lost": 435,
+            "won-hard": 3913,
+            "won-normal": 3552
           },
-          "totalPlayers": 7849
+          "totalPlayers": 7900
         },
         {
           "id": "l-splitted",
           "name": "Splitted",
           "numberInExpedition": 80,
-          "feedbackCount": 381,
-          "avgFeedback": 4.07,
-          "positiveFeedbackCount": 290,
+          "feedbackCount": 382,
+          "avgFeedback": 4.08,
+          "positiveFeedbackCount": 291,
           "outcomes": {
-            "lost": 2597,
-            "won-hard": 3075,
-            "won-normal": 2532
+            "lost": 2621,
+            "won-hard": 3095,
+            "won-normal": 2547
           },
-          "totalPlayers": 8204
+          "totalPlayers": 8263
         },
         {
           "id": "l-antractica",
           "name": "Antarctica",
           "numberInExpedition": 81,
-          "feedbackCount": 439,
-          "avgFeedback": 3.87,
-          "positiveFeedbackCount": 306,
+          "feedbackCount": 443,
+          "avgFeedback": 3.88,
+          "positiveFeedbackCount": 310,
           "outcomes": {
-            "lost": 3301,
-            "won-hard": 3466,
-            "won-normal": 2883
+            "lost": 3322,
+            "won-hard": 3481,
+            "won-normal": 2910
           },
-          "totalPlayers": 9650
+          "totalPlayers": 9713
         },
         {
           "id": "l-partizan",
           "name": "Partizan",
           "numberInExpedition": 82,
-          "feedbackCount": 431,
+          "feedbackCount": 432,
           "avgFeedback": 4.27,
-          "positiveFeedbackCount": 358,
+          "positiveFeedbackCount": 359,
           "outcomes": {
-            "lost": 2119,
-            "won-hard": 3773,
-            "won-normal": 3198
+            "lost": 2134,
+            "won-hard": 3798,
+            "won-normal": 3227
           },
-          "totalPlayers": 9090
+          "totalPlayers": 9159
         },
         {
           "id": "l-up",
           "name": "Up",
           "numberInExpedition": 83,
-          "feedbackCount": 478,
-          "avgFeedback": 4.29,
-          "positiveFeedbackCount": 393,
+          "feedbackCount": 481,
+          "avgFeedback": 4.3,
+          "positiveFeedbackCount": 396,
           "outcomes": {
-            "lost": 1244,
-            "won-hard": 3893,
-            "won-normal": 3578
+            "lost": 1248,
+            "won-hard": 3916,
+            "won-normal": 3596
           },
-          "totalPlayers": 8715
+          "totalPlayers": 8760
         },
         {
           "id": "l-constantinople",
           "name": "Constantinople",
           "numberInExpedition": 84,
-          "feedbackCount": 468,
-          "avgFeedback": 4.2,
-          "positiveFeedbackCount": 380,
+          "feedbackCount": 472,
+          "avgFeedback": 4.21,
+          "positiveFeedbackCount": 383,
           "outcomes": {
-            "lost": 2000,
-            "won-hard": 3935,
-            "won-normal": 3914
+            "lost": 2017,
+            "won-hard": 3956,
+            "won-normal": 3946
           },
-          "totalPlayers": 9849
+          "totalPlayers": 9919
         },
         {
           "id": "l-treble",
           "name": "Treble",
           "numberInExpedition": 85,
-          "feedbackCount": 394,
+          "feedbackCount": 396,
           "avgFeedback": 4.26,
-          "positiveFeedbackCount": 326,
+          "positiveFeedbackCount": 328,
           "outcomes": {
-            "lost": 1383,
-            "won-hard": 3422,
-            "won-normal": 3131
+            "lost": 1399,
+            "won-hard": 3439,
+            "won-normal": 3150
           },
-          "totalPlayers": 7936
+          "totalPlayers": 7988
         },
         {
           "id": "l-bulldozer",
           "name": "Bulldozer",
           "numberInExpedition": 86,
-          "feedbackCount": 460,
+          "feedbackCount": 461,
           "avgFeedback": 4.37,
-          "positiveFeedbackCount": 385,
+          "positiveFeedbackCount": 386,
           "outcomes": {
-            "lost": 2022,
-            "won-hard": 3319,
-            "won-normal": 2973
+            "lost": 2034,
+            "won-hard": 3339,
+            "won-normal": 2987
           },
-          "totalPlayers": 8314
+          "totalPlayers": 8360
         },
         {
           "id": "l-nyc",
           "name": "NYC",
           "numberInExpedition": 87,
-          "feedbackCount": 412,
+          "feedbackCount": 414,
           "avgFeedback": 4.47,
-          "positiveFeedbackCount": 363,
+          "positiveFeedbackCount": 364,
           "outcomes": {
-            "lost": 983,
-            "won-hard": 3952,
-            "won-normal": 3762
+            "lost": 988,
+            "won-hard": 3972,
+            "won-normal": 3798
           },
-          "totalPlayers": 8697
+          "totalPlayers": 8758
         },
         {
           "id": "l-one-memory",
@@ -2850,11 +2850,11 @@
           "avgFeedback": 4.46,
           "positiveFeedbackCount": 341,
           "outcomes": {
-            "lost": 932,
-            "won-hard": 3693,
-            "won-normal": 3494
+            "lost": 939,
+            "won-hard": 3713,
+            "won-normal": 3523
           },
-          "totalPlayers": 8119
+          "totalPlayers": 8175
         }
       ]
     },
@@ -2866,146 +2866,159 @@
           "id": "l-bandit-fort",
           "name": "Bandit Fort",
           "numberInExpedition": 1,
-          "feedbackCount": 697,
-          "avgFeedback": 4.4,
-          "positiveFeedbackCount": 596,
+          "feedbackCount": 700,
+          "avgFeedback": 4.41,
+          "positiveFeedbackCount": 599,
           "outcomes": {
-            "lost": 3373,
-            "won-hard": 5810,
-            "won-normal": 7563
+            "lost": 3383,
+            "won-hard": 5853,
+            "won-normal": 7613
           },
-          "totalPlayers": 16746
+          "totalPlayers": 16849
         },
         {
           "id": "l-sir-robin",
           "name": "Brave Sir Robin",
           "numberInExpedition": 2,
-          "feedbackCount": 632,
-          "avgFeedback": 4.37,
-          "positiveFeedbackCount": 532,
+          "feedbackCount": 636,
+          "avgFeedback": 4.36,
+          "positiveFeedbackCount": 535,
           "outcomes": {
-            "lost": 2550,
-            "won-hard": 5548,
-            "won-normal": 7352
+            "lost": 2569,
+            "won-hard": 5593,
+            "won-normal": 7391
           },
-          "totalPlayers": 15450
+          "totalPlayers": 15553
         },
         {
           "id": "l-knightfight",
           "name": "Knight Fight",
           "numberInExpedition": 3,
-          "feedbackCount": 674,
+          "feedbackCount": 677,
           "avgFeedback": 4.29,
-          "positiveFeedbackCount": 559,
+          "positiveFeedbackCount": 561,
           "outcomes": {
-            "lost": 4736,
-            "won-hard": 5524,
-            "won-normal": 6797
+            "lost": 4757,
+            "won-hard": 5566,
+            "won-normal": 6842
           },
-          "totalPlayers": 17057
+          "totalPlayers": 17165
         },
         {
           "id": "l-nomad",
           "name": "Nomad",
           "numberInExpedition": 4,
-          "feedbackCount": 737,
+          "feedbackCount": 741,
           "avgFeedback": 4.2,
-          "positiveFeedbackCount": 588,
+          "positiveFeedbackCount": 591,
           "outcomes": {
-            "lost": 9659,
-            "won-hard": 5121,
-            "won-normal": 5729
+            "lost": 9722,
+            "won-hard": 5162,
+            "won-normal": 5761
           },
-          "totalPlayers": 20509
+          "totalPlayers": 20645
         },
         {
           "id": "l-swamped",
           "name": "Swamped",
           "numberInExpedition": 5,
-          "feedbackCount": 639,
+          "feedbackCount": 640,
           "avgFeedback": 4.38,
-          "positiveFeedbackCount": 544,
+          "positiveFeedbackCount": 545,
           "outcomes": {
-            "lost": 2773,
-            "won-hard": 5162,
-            "won-normal": 6559
+            "lost": 2799,
+            "won-hard": 5200,
+            "won-normal": 6606
           },
-          "totalPlayers": 14494
+          "totalPlayers": 14605
         },
         {
           "id": "l-occupation",
           "name": "Occupation",
           "numberInExpedition": 6,
-          "feedbackCount": 702,
-          "avgFeedback": 4.09,
-          "positiveFeedbackCount": 534,
+          "feedbackCount": 705,
+          "avgFeedback": 4.08,
+          "positiveFeedbackCount": 535,
           "outcomes": {
-            "lost": 6457,
-            "won-hard": 5088,
-            "won-normal": 5817
+            "lost": 6503,
+            "won-hard": 5128,
+            "won-normal": 5849
           },
-          "totalPlayers": 17362
+          "totalPlayers": 17480
         },
         {
           "id": "l-gold-rush",
           "name": "Gold Rush",
           "numberInExpedition": 7,
-          "feedbackCount": 706,
-          "avgFeedback": 4.45,
-          "positiveFeedbackCount": 616,
+          "feedbackCount": 716,
+          "avgFeedback": 4.44,
+          "positiveFeedbackCount": 622,
           "outcomes": {
-            "lost": 3559,
-            "won-hard": 5177,
-            "won-normal": 7482
+            "lost": 3590,
+            "won-hard": 5214,
+            "won-normal": 7534
           },
-          "totalPlayers": 16218
+          "totalPlayers": 16338
         },
         {
           "id": "l-xmas-1",
           "name": "Merry Christmas",
           "numberInExpedition": 8,
-          "feedbackCount": 1002,
-          "avgFeedback": 4.14,
-          "positiveFeedbackCount": 763,
+          "feedbackCount": 1008,
+          "avgFeedback": 4.13,
+          "positiveFeedbackCount": 766,
           "outcomes": {
-            "lost": 11119,
+            "lost": 11237,
             "won-hard": 101,
-            "won-normal": 10959
+            "won-normal": 11045
           },
-          "totalPlayers": 22179
+          "totalPlayers": 22383
+        },
+        {
+          "id": "l-salient-night",
+          "name": "Salient Night",
+          "numberInExpedition": 9,
+          "feedbackCount": 134,
+          "avgFeedback": 3.37,
+          "positiveFeedbackCount": 74,
+          "outcomes": {
+            "lost": 1153,
+            "won-hard": 244
+          },
+          "totalPlayers": 1397
         },
         {
           "id": "l-easter-egg",
           "name": "Easter Egg",
-          "numberInExpedition": 9,
-          "feedbackCount": 629,
+          "numberInExpedition": 10,
+          "feedbackCount": 632,
           "avgFeedback": 4.25,
-          "positiveFeedbackCount": 498,
+          "positiveFeedbackCount": 500,
           "outcomes": {
-            "lost": 3594,
-            "won-hard": 5986,
-            "won-normal": 9032
+            "lost": 3620,
+            "won-hard": 6028,
+            "won-normal": 9076
           },
-          "totalPlayers": 18612
+          "totalPlayers": 18724
         },
         {
           "id": "l-regicide",
           "name": "Regicide",
-          "numberInExpedition": 10,
-          "feedbackCount": 725,
+          "numberInExpedition": 11,
+          "feedbackCount": 726,
           "avgFeedback": 4.07,
-          "positiveFeedbackCount": 543,
+          "positiveFeedbackCount": 544,
           "outcomes": {
-            "lost": 10293,
-            "won-hard": 4809,
-            "won-normal": 6695
+            "lost": 10372,
+            "won-hard": 4853,
+            "won-normal": 6748
           },
-          "totalPlayers": 21797
+          "totalPlayers": 21973
         }
       ]
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-19T02:06:33.759Z"
+    "generatedAt": "2026-12-30T06:49:48.508Z"
   }
 }
