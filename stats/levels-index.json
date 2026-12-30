@@ -65,6 +65,252 @@
     {
       "id": "x-old-world",
       "name": "Old World",
+      "completions": {
+        "barWidth": 50,
+        "maxTurns": 2000,
+        "normal": {
+          "players": 1816,
+          "histogram": [
+            {
+              "turns": 600,
+              "players": 2
+            },
+            {
+              "turns": 650,
+              "players": 2
+            },
+            {
+              "turns": 700,
+              "players": 2
+            },
+            {
+              "turns": 750,
+              "players": 21
+            },
+            {
+              "turns": 800,
+              "players": 30
+            },
+            {
+              "turns": 850,
+              "players": 81
+            },
+            {
+              "turns": 900,
+              "players": 93
+            },
+            {
+              "turns": 950,
+              "players": 139
+            },
+            {
+              "turns": 1000,
+              "players": 170
+            },
+            {
+              "turns": 1050,
+              "players": 191
+            },
+            {
+              "turns": 1100,
+              "players": 202
+            },
+            {
+              "turns": 1150,
+              "players": 172
+            },
+            {
+              "turns": 1200,
+              "players": 162
+            },
+            {
+              "turns": 1250,
+              "players": 151
+            },
+            {
+              "turns": 1300,
+              "players": 89
+            },
+            {
+              "turns": 1350,
+              "players": 75
+            },
+            {
+              "turns": 1400,
+              "players": 60
+            },
+            {
+              "turns": 1450,
+              "players": 50
+            },
+            {
+              "turns": 1500,
+              "players": 32
+            },
+            {
+              "turns": 1550,
+              "players": 30
+            },
+            {
+              "turns": 1600,
+              "players": 9
+            },
+            {
+              "turns": 1650,
+              "players": 14
+            },
+            {
+              "turns": 1700,
+              "players": 12
+            },
+            {
+              "turns": 1750,
+              "players": 4
+            },
+            {
+              "turns": 1800,
+              "players": 2
+            },
+            {
+              "turns": 1850,
+              "players": 5
+            },
+            {
+              "turns": 1900,
+              "players": 3
+            },
+            {
+              "turns": 1950,
+              "players": 2
+            },
+            {
+              "turns": 2000,
+              "players": 11
+            }
+          ]
+        },
+        "hard": {
+          "players": 1079,
+          "histogram": [
+            {
+              "turns": 600,
+              "players": 6
+            },
+            {
+              "turns": 650,
+              "players": 12
+            },
+            {
+              "turns": 700,
+              "players": 9
+            },
+            {
+              "turns": 750,
+              "players": 23
+            },
+            {
+              "turns": 800,
+              "players": 36
+            },
+            {
+              "turns": 850,
+              "players": 53
+            },
+            {
+              "turns": 900,
+              "players": 57
+            },
+            {
+              "turns": 950,
+              "players": 85
+            },
+            {
+              "turns": 1000,
+              "players": 80
+            },
+            {
+              "turns": 1050,
+              "players": 106
+            },
+            {
+              "turns": 1100,
+              "players": 92
+            },
+            {
+              "turns": 1150,
+              "players": 104
+            },
+            {
+              "turns": 1200,
+              "players": 81
+            },
+            {
+              "turns": 1250,
+              "players": 86
+            },
+            {
+              "turns": 1300,
+              "players": 56
+            },
+            {
+              "turns": 1350,
+              "players": 45
+            },
+            {
+              "turns": 1400,
+              "players": 35
+            },
+            {
+              "turns": 1450,
+              "players": 22
+            },
+            {
+              "turns": 1500,
+              "players": 17
+            },
+            {
+              "turns": 1550,
+              "players": 21
+            },
+            {
+              "turns": 1600,
+              "players": 9
+            },
+            {
+              "turns": 1650,
+              "players": 14
+            },
+            {
+              "turns": 1700,
+              "players": 3
+            },
+            {
+              "turns": 1750,
+              "players": 5
+            },
+            {
+              "turns": 1800,
+              "players": 6
+            },
+            {
+              "turns": 1850,
+              "players": 0
+            },
+            {
+              "turns": 1900,
+              "players": 2
+            },
+            {
+              "turns": 1950,
+              "players": 2
+            },
+            {
+              "turns": 2000,
+              "players": 10
+            }
+          ]
+        }
+      },
       "levels": [
         {
           "id": "l-bottleneck",
@@ -981,6 +1227,280 @@
     {
       "id": "x-islands-of-pain",
       "name": "Islands of Pain",
+      "completions": {
+        "barWidth": 25,
+        "maxTurns": 1200,
+        "normal": {
+          "players": 831,
+          "histogram": [
+            {
+              "turns": 425,
+              "players": 2
+            },
+            {
+              "turns": 450,
+              "players": 0
+            },
+            {
+              "turns": 475,
+              "players": 3
+            },
+            {
+              "turns": 500,
+              "players": 0
+            },
+            {
+              "turns": 525,
+              "players": 5
+            },
+            {
+              "turns": 550,
+              "players": 15
+            },
+            {
+              "turns": 575,
+              "players": 16
+            },
+            {
+              "turns": 600,
+              "players": 21
+            },
+            {
+              "turns": 625,
+              "players": 34
+            },
+            {
+              "turns": 650,
+              "players": 45
+            },
+            {
+              "turns": 675,
+              "players": 51
+            },
+            {
+              "turns": 700,
+              "players": 61
+            },
+            {
+              "turns": 725,
+              "players": 64
+            },
+            {
+              "turns": 750,
+              "players": 73
+            },
+            {
+              "turns": 775,
+              "players": 69
+            },
+            {
+              "turns": 800,
+              "players": 57
+            },
+            {
+              "turns": 825,
+              "players": 52
+            },
+            {
+              "turns": 850,
+              "players": 49
+            },
+            {
+              "turns": 875,
+              "players": 32
+            },
+            {
+              "turns": 900,
+              "players": 41
+            },
+            {
+              "turns": 925,
+              "players": 21
+            },
+            {
+              "turns": 950,
+              "players": 22
+            },
+            {
+              "turns": 975,
+              "players": 16
+            },
+            {
+              "turns": 1000,
+              "players": 20
+            },
+            {
+              "turns": 1025,
+              "players": 9
+            },
+            {
+              "turns": 1050,
+              "players": 7
+            },
+            {
+              "turns": 1075,
+              "players": 5
+            },
+            {
+              "turns": 1100,
+              "players": 7
+            },
+            {
+              "turns": 1125,
+              "players": 0
+            },
+            {
+              "turns": 1150,
+              "players": 7
+            },
+            {
+              "turns": 1175,
+              "players": 6
+            },
+            {
+              "turns": 1200,
+              "players": 19
+            }
+          ]
+        },
+        "hard": {
+          "players": 848,
+          "histogram": [
+            {
+              "turns": 400,
+              "players": 2
+            },
+            {
+              "turns": 425,
+              "players": 3
+            },
+            {
+              "turns": 450,
+              "players": 4
+            },
+            {
+              "turns": 475,
+              "players": 5
+            },
+            {
+              "turns": 500,
+              "players": 15
+            },
+            {
+              "turns": 525,
+              "players": 16
+            },
+            {
+              "turns": 550,
+              "players": 18
+            },
+            {
+              "turns": 575,
+              "players": 26
+            },
+            {
+              "turns": 600,
+              "players": 43
+            },
+            {
+              "turns": 625,
+              "players": 27
+            },
+            {
+              "turns": 650,
+              "players": 47
+            },
+            {
+              "turns": 675,
+              "players": 66
+            },
+            {
+              "turns": 700,
+              "players": 62
+            },
+            {
+              "turns": 725,
+              "players": 55
+            },
+            {
+              "turns": 750,
+              "players": 59
+            },
+            {
+              "turns": 775,
+              "players": 51
+            },
+            {
+              "turns": 800,
+              "players": 50
+            },
+            {
+              "turns": 825,
+              "players": 46
+            },
+            {
+              "turns": 850,
+              "players": 35
+            },
+            {
+              "turns": 875,
+              "players": 30
+            },
+            {
+              "turns": 900,
+              "players": 25
+            },
+            {
+              "turns": 925,
+              "players": 30
+            },
+            {
+              "turns": 950,
+              "players": 19
+            },
+            {
+              "turns": 975,
+              "players": 17
+            },
+            {
+              "turns": 1000,
+              "players": 14
+            },
+            {
+              "turns": 1025,
+              "players": 13
+            },
+            {
+              "turns": 1050,
+              "players": 13
+            },
+            {
+              "turns": 1075,
+              "players": 10
+            },
+            {
+              "turns": 1100,
+              "players": 4
+            },
+            {
+              "turns": 1125,
+              "players": 7
+            },
+            {
+              "turns": 1150,
+              "players": 4
+            },
+            {
+              "turns": 1175,
+              "players": 6
+            },
+            {
+              "turns": 1200,
+              "players": 24
+            }
+          ]
+        }
+      },
       "levels": [
         {
           "id": "l-volcano",
@@ -1547,6 +2067,205 @@
     {
       "id": "x-dead-islands",
       "name": "Dead Islands",
+      "completions": {
+        "barWidth": 5,
+        "maxTurns": 160,
+        "fixedAIDifficulty": "normal",
+        "normal": {
+          "players": 9222,
+          "histogram": [
+            {
+              "turns": 25,
+              "players": 12
+            },
+            {
+              "turns": 30,
+              "players": 45
+            },
+            {
+              "turns": 35,
+              "players": 54
+            },
+            {
+              "turns": 40,
+              "players": 92
+            },
+            {
+              "turns": 45,
+              "players": 120
+            },
+            {
+              "turns": 50,
+              "players": 244
+            },
+            {
+              "turns": 55,
+              "players": 332
+            },
+            {
+              "turns": 60,
+              "players": 489
+            },
+            {
+              "turns": 65,
+              "players": 692
+            },
+            {
+              "turns": 70,
+              "players": 767
+            },
+            {
+              "turns": 75,
+              "players": 785
+            },
+            {
+              "turns": 80,
+              "players": 765
+            },
+            {
+              "turns": 85,
+              "players": 736
+            },
+            {
+              "turns": 90,
+              "players": 680
+            },
+            {
+              "turns": 95,
+              "players": 583
+            },
+            {
+              "turns": 100,
+              "players": 485
+            },
+            {
+              "turns": 105,
+              "players": 423
+            },
+            {
+              "turns": 110,
+              "players": 343
+            },
+            {
+              "turns": 115,
+              "players": 287
+            },
+            {
+              "turns": 120,
+              "players": 212
+            },
+            {
+              "turns": 125,
+              "players": 195
+            },
+            {
+              "turns": 130,
+              "players": 153
+            },
+            {
+              "turns": 135,
+              "players": 127
+            },
+            {
+              "turns": 140,
+              "players": 95
+            },
+            {
+              "turns": 145,
+              "players": 91
+            },
+            {
+              "turns": 150,
+              "players": 60
+            },
+            {
+              "turns": 155,
+              "players": 67
+            },
+            {
+              "turns": 160,
+              "players": 288
+            }
+          ]
+        },
+        "hard": {
+          "players": 54,
+          "histogram": [
+            {
+              "turns": 35,
+              "players": 4
+            },
+            {
+              "turns": 40,
+              "players": 0
+            },
+            {
+              "turns": 45,
+              "players": 3
+            },
+            {
+              "turns": 50,
+              "players": 3
+            },
+            {
+              "turns": 55,
+              "players": 2
+            },
+            {
+              "turns": 60,
+              "players": 4
+            },
+            {
+              "turns": 65,
+              "players": 4
+            },
+            {
+              "turns": 70,
+              "players": 5
+            },
+            {
+              "turns": 75,
+              "players": 4
+            },
+            {
+              "turns": 80,
+              "players": 5
+            },
+            {
+              "turns": 85,
+              "players": 2
+            },
+            {
+              "turns": 90,
+              "players": 4
+            },
+            {
+              "turns": 95,
+              "players": 0
+            },
+            {
+              "turns": 100,
+              "players": 4
+            },
+            {
+              "turns": 105,
+              "players": 2
+            },
+            {
+              "turns": 110,
+              "players": 0
+            },
+            {
+              "turns": 115,
+              "players": 0
+            },
+            {
+              "turns": 120,
+              "players": 3
+            }
+          ]
+        }
+      },
       "levels": [
         {
           "id": "l-dead-islands-arrival",
@@ -1623,6 +2342,300 @@
     {
       "id": "x-community-maps",
       "name": "Mapmaker's Archipelago",
+      "completions": {
+        "barWidth": 50,
+        "maxTurns": 2800,
+        "normal": {
+          "players": 238,
+          "histogram": [
+            {
+              "turns": 1200,
+              "players": 2
+            },
+            {
+              "turns": 1250,
+              "players": 0
+            },
+            {
+              "turns": 1300,
+              "players": 0
+            },
+            {
+              "turns": 1350,
+              "players": 4
+            },
+            {
+              "turns": 1400,
+              "players": 9
+            },
+            {
+              "turns": 1450,
+              "players": 13
+            },
+            {
+              "turns": 1500,
+              "players": 18
+            },
+            {
+              "turns": 1550,
+              "players": 15
+            },
+            {
+              "turns": 1600,
+              "players": 15
+            },
+            {
+              "turns": 1650,
+              "players": 10
+            },
+            {
+              "turns": 1700,
+              "players": 17
+            },
+            {
+              "turns": 1750,
+              "players": 20
+            },
+            {
+              "turns": 1800,
+              "players": 20
+            },
+            {
+              "turns": 1850,
+              "players": 14
+            },
+            {
+              "turns": 1900,
+              "players": 17
+            },
+            {
+              "turns": 1950,
+              "players": 6
+            },
+            {
+              "turns": 2000,
+              "players": 10
+            },
+            {
+              "turns": 2050,
+              "players": 16
+            },
+            {
+              "turns": 2100,
+              "players": 5
+            },
+            {
+              "turns": 2150,
+              "players": 2
+            },
+            {
+              "turns": 2200,
+              "players": 2
+            },
+            {
+              "turns": 2250,
+              "players": 3
+            },
+            {
+              "turns": 2300,
+              "players": 2
+            },
+            {
+              "turns": 2350,
+              "players": 4
+            },
+            {
+              "turns": 2400,
+              "players": 2
+            },
+            {
+              "turns": 2450,
+              "players": 0
+            },
+            {
+              "turns": 2500,
+              "players": 0
+            },
+            {
+              "turns": 2550,
+              "players": 0
+            },
+            {
+              "turns": 2600,
+              "players": 0
+            },
+            {
+              "turns": 2650,
+              "players": 0
+            },
+            {
+              "turns": 2700,
+              "players": 0
+            },
+            {
+              "turns": 2750,
+              "players": 0
+            },
+            {
+              "turns": 2800,
+              "players": 5
+            }
+          ]
+        },
+        "hard": {
+          "players": 437,
+          "histogram": [
+            {
+              "turns": 1000,
+              "players": 4
+            },
+            {
+              "turns": 1050,
+              "players": 3
+            },
+            {
+              "turns": 1100,
+              "players": 3
+            },
+            {
+              "turns": 1150,
+              "players": 8
+            },
+            {
+              "turns": 1200,
+              "players": 8
+            },
+            {
+              "turns": 1250,
+              "players": 6
+            },
+            {
+              "turns": 1300,
+              "players": 12
+            },
+            {
+              "turns": 1350,
+              "players": 13
+            },
+            {
+              "turns": 1400,
+              "players": 18
+            },
+            {
+              "turns": 1450,
+              "players": 13
+            },
+            {
+              "turns": 1500,
+              "players": 20
+            },
+            {
+              "turns": 1550,
+              "players": 22
+            },
+            {
+              "turns": 1600,
+              "players": 22
+            },
+            {
+              "turns": 1650,
+              "players": 31
+            },
+            {
+              "turns": 1700,
+              "players": 31
+            },
+            {
+              "turns": 1750,
+              "players": 34
+            },
+            {
+              "turns": 1800,
+              "players": 30
+            },
+            {
+              "turns": 1850,
+              "players": 16
+            },
+            {
+              "turns": 1900,
+              "players": 17
+            },
+            {
+              "turns": 1950,
+              "players": 23
+            },
+            {
+              "turns": 2000,
+              "players": 13
+            },
+            {
+              "turns": 2050,
+              "players": 16
+            },
+            {
+              "turns": 2100,
+              "players": 10
+            },
+            {
+              "turns": 2150,
+              "players": 11
+            },
+            {
+              "turns": 2200,
+              "players": 7
+            },
+            {
+              "turns": 2250,
+              "players": 9
+            },
+            {
+              "turns": 2300,
+              "players": 4
+            },
+            {
+              "turns": 2350,
+              "players": 9
+            },
+            {
+              "turns": 2400,
+              "players": 6
+            },
+            {
+              "turns": 2450,
+              "players": 2
+            },
+            {
+              "turns": 2500,
+              "players": 0
+            },
+            {
+              "turns": 2550,
+              "players": 0
+            },
+            {
+              "turns": 2600,
+              "players": 5
+            },
+            {
+              "turns": 2650,
+              "players": 2
+            },
+            {
+              "turns": 2700,
+              "players": 0
+            },
+            {
+              "turns": 2750,
+              "players": 0
+            },
+            {
+              "turns": 2800,
+              "players": 6
+            }
+          ]
+        }
+      },
       "levels": [
         {
           "id": "l-small-world",
@@ -2983,7 +3996,8 @@
           "positiveFeedbackCount": 74,
           "outcomes": {
             "lost": 1153,
-            "won-hard": 244
+            "won-hard": 244,
+            "won-normal": 0
           },
           "totalPlayers": 1397
         },
@@ -3019,6 +4033,6 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-30T06:49:48.508Z"
+    "generatedAt": "2026-12-30T07:49:34.917Z"
   }
 }
