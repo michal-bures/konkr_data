@@ -1,4 +1,4 @@
-// The game passes its panel colors in the URL (HelpPanel.ts, keep the names in sync), e.g. ?background=2d7190&text=f9f9f9
+// The game passes its panel colors in the URL (HelpPage.ts, keep the names in sync), e.g. ?background=2d7190&text=f9f9f9
 const THEME_COLORS = ['background', 'card', 'raised', 'sunken', 'border', 'text', 'text-muted', 'accent']
 applyThemeColors()
 
